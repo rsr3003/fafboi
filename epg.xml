@@ -563,29 +563,45 @@
     <desc lang="en">Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/81da5b83-d109-48bb-9d08-b072d369fd1c/cover"/>
   </programme>
-  <programme channel="sky.main.uk" start="20261201070000 +0000" stop="20261201080000 +0000">
+  <programme channel="sky.main.uk" start="20261201070000 +0000" stop="20261201073000 +0000">
     <title lang="en">Sky Sports Breakfast</title>
     <desc lang="en">Stay across the biggest sports stories this morning with a wrap-up of the headlines.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/16ad674d-3dbf-4533-8116-9f0339b1c760/cover"/>
   </programme>
-  <programme channel="sky.main.uk" start="20261201080000 +0000" stop="20261201080500 +0000">
-    <title lang="en">The Best of The WBBL</title>
-    <desc lang="en">A look back at a memorable encounter from the 2022 season of the Women's Big Bash League, as the Adelaide Strikers went toe to toe with the Brisbane Heat.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5fdb5337-7a4a-3714-9669-3a87c5793560/cover"/>
-  </programme>
-  <programme channel="sky.main.uk" start="20261201080500 +0000" stop="20261201110000 +0000">
-    <title lang="en">Live WBBL Knockout TBD v TBD</title>
-    <desc lang="en">The Women's Big Bash League knockouts get underway with a Knockout clash. The winner here advances to the Challenger.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eedf9436-c603-41b7-b84a-c2526cd5e50f/cover"/>
-  </programme>
-  <programme channel="sky.main.uk" start="20261201110000 +0000" stop="20261201193000 +0000">
+  <programme channel="sky.main.uk" start="20261201073000 +0000" stop="20261201160000 +0000">
     <title lang="en">Live 1st ODI SA V BAN</title>
     <desc lang="en">South Africa's hosting duties continue with the opening ODI in a three-match series against a touring Bangladesh - set to stay for a further three 20-over match-ups.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a96e5f97-876a-4112-82c8-a38703377c88/cover"/>
   </programme>
+  <programme channel="sky.main.uk" start="20261201160000 +0000" stop="20261201170000 +0000">
+    <title lang="en">Sports Desk</title>
+    <desc lang="en">A breakdown of the stories hitting the news desk this afternoon, with live analysis and comment plus extended interviews with the headline makers.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e0acf59e-7bd6-4f6b-aa76-69f16536c925/cover"/>
+  </programme>
+  <programme channel="sky.main.uk" start="20261201170000 +0000" stop="20261201180000 +0000">
+    <title lang="en">Live: The Premier League Show</title>
+    <desc lang="en">Your essential daily guide to the Premier League. With exclusive interviews, topical debate and the latest news from all 20 top-flight clubs.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7412d317-20f2-4dae-bb21-f39e0642e5c3/cover"/>
+    <episode-num system="xmltv_ns">2025.165.0</episode-num>
+    <episode-num system="onscreen">S2026E166</episode-num>
+  </programme>
+  <programme channel="sky.main.uk" start="20261201180000 +0000" stop="20261201190000 +0000">
+    <title lang="en">Live: The Premier League Show</title>
+    <desc lang="en">Your essential daily guide to the Premier League. With exclusive interviews, topical debate and the latest news from all 20 top-flight clubs.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7412d317-20f2-4dae-bb21-f39e0642e5c3/cover"/>
+    <episode-num system="xmltv_ns">2025.165.0</episode-num>
+    <episode-num system="onscreen">S2026E166</episode-num>
+  </programme>
+  <programme channel="sky.main.uk" start="20261201190000 +0000" stop="20261201193000 +0000">
+    <title lang="en">Soccer Special</title>
+    <desc lang="en">Stay up to speed with the evening's football up and down the country as goals go in and updates arrive in the studio from around the grounds.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3ccfce7b-9aa1-4907-bd96-b7b7e3884952/cover"/>
+    <episode-num system="xmltv_ns">2025.17.0</episode-num>
+    <episode-num system="onscreen">S2026E18</episode-num>
+  </programme>
   <programme channel="sky.main.uk" start="20261201193000 +0000" stop="20261201223000 +0000">
     <title lang="en">Live PL: Coventry v Ipswich</title>
-    <desc lang="en">Coventry City play host to Ipswich Town at the CBS Arena in the Premier League. (01.12)</desc>
+    <desc lang="en">Two of this season's promoted sides Coventry City and Ipswich Town - locked on 12 points apiece 12 games into the Premier League - go head to head at the CBS Arena.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a9a58dcc-8f56-4be3-a5e4-2c173b6007ab/cover"/>
   </programme>
   <programme channel="sky.main.uk" start="20261201223000 +0000" stop="20261201230000 +0000">
@@ -600,17 +616,17 @@
   </programme>
   <programme channel="sky.main.uk" start="20261202000000 +0000" stop="20261202040000 +0000">
     <title lang="en">Live NBA: Knicks @ Bulls</title>
-    <desc lang="en">The Chicago Bulls take on the reigning NBA champions New York Knicks during the 2026-27 regular season.</desc>
+    <desc lang="en">The Chicago Bulls take on the New York Knicks during the 2026-27 regular season. The 12-8 reigning champions New York have suffered two defeats on the spin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5ae53ea7-b981-45de-9e0e-731ba3626110/cover"/>
   </programme>
   <programme channel="sky.main.uk" start="20261202040000 +0000" stop="20261202060000 +0000">
     <title lang="en">Live NBA: Timberwolves @ Blazers</title>
-    <desc lang="en">The Portland Trail Blazers take on the Minnesota Timberwolves in a match-up from the 2026-27 NBA regular season.</desc>
+    <desc lang="en">Ja Morant's 14-6 Portland Trail Blazers take on Ayo Dosunmu and the 15-6 Minnesota Timberwolves in a match-up from the 2026-27 NBA regular season.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f9af84d5-13df-44bb-94cd-9d8fde8ced68/cover"/>
   </programme>
   <programme channel="sky.main.uk" start="20261202060000 +0000" stop="20261202070000 +0000">
     <title lang="en">Live NBA: Timberwolves @ Blazers</title>
-    <desc lang="en">The Portland Trail Blazers take on the Minnesota Timberwolves in a match-up from the 2026-27 NBA regular season.</desc>
+    <desc lang="en">Ja Morant's 14-6 Portland Trail Blazers take on Ayo Dosunmu and the 15-6 Minnesota Timberwolves in a match-up from the 2026-27 NBA regular season.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f9af84d5-13df-44bb-94cd-9d8fde8ced68/cover"/>
   </programme>
   <programme channel="sky.main.uk" start="20261202070000 +0000" stop="20261202080000 +0000">
@@ -679,12 +695,12 @@
   </programme>
   <programme channel="sky.main.uk" start="20261202180000 +0000" stop="20261202213000 +0000">
     <title lang="en">Live PL: Liverpool v Sunderland</title>
-    <desc lang="en">Liverpool play host to Sunderland at Anfield in the Premier League.</desc>
+    <desc lang="en">Coming away from the Hill Dickinson Stadium with a point in the Merseyside derby, Andoni Iraola's Liverpool return to Anfield for the visit of Regis Le Bris' struggling Sunderland.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6d89960a-bd01-49e6-9b35-31aa9269f52d/cover"/>
   </programme>
   <programme channel="sky.main.uk" start="20261202213000 +0000" stop="20261202231500 +0000">
     <title lang="en">Live PL: Newcastle v Man United</title>
-    <desc lang="en">Newcastle United play host to Manchester United at St James' Park in the Premier League.</desc>
+    <desc lang="en">Mauricio Pochettino's Manchester United make a midweek trip to Tyneside following Sunday's miserable defeat, facing a Newcastle side who stunned high-flying Brighton on Sunday.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8089cb45-3ec6-4358-993b-055a4e9002a4/cover"/>
   </programme>
   <programme channel="sky.main.uk" start="20261202231500 +0000" stop="20261203010000 +0000">
@@ -1169,7 +1185,7 @@
   </programme>
   <programme channel="sky.premier.uk" start="20261201193000 +0000" stop="20261201223000 +0000">
     <title lang="en">Live PL: Coventry v Ipswich</title>
-    <desc lang="en">Coventry City play host to Ipswich Town at the CBS Arena in the Premier League. (01.12)</desc>
+    <desc lang="en">Two of this season's promoted sides Coventry City and Ipswich Town - locked on 12 points apiece 12 games into the Premier League - go head to head at the CBS Arena.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a9a58dcc-8f56-4be3-a5e4-2c173b6007ab/cover"/>
   </programme>
   <programme channel="sky.premier.uk" start="20261201223000 +0000" stop="20261201230000 +0000">
@@ -1188,7 +1204,7 @@
   </programme>
   <programme channel="sky.premier.uk" start="20261201233000 +0000" stop="20261202000000 +0000">
     <title lang="en">PL: Coventry v Ipswich Highlights</title>
-    <desc lang="en">Coventry City play host to Ipswich Town at the CBS Arena in the Premier League. (01.12)</desc>
+    <desc lang="en">Two of this season's promoted sides Coventry City and Ipswich Town - locked on 12 points apiece 12 games into the Premier League - go head to head at the CBS Arena. (01.12)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1f324a3a-63ba-4093-a5fe-eaa4fa4027dc/cover"/>
     <episode-num system="xmltv_ns">2025.433.0</episode-num>
     <episode-num system="onscreen">S2026E434</episode-num>
@@ -1274,7 +1290,7 @@
   </programme>
   <programme channel="sky.premier.uk" start="20261202080000 +0000" stop="20261202083000 +0000">
     <title lang="en">PL: Coventry v Ipswich Highlights</title>
-    <desc lang="en">Coventry City play host to Ipswich Town at the CBS Arena in the Premier League. (01.12)</desc>
+    <desc lang="en">Two of this season's promoted sides Coventry City and Ipswich Town - locked on 12 points apiece 12 games into the Premier League - go head to head at the CBS Arena. (01.12)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1f324a3a-63ba-4093-a5fe-eaa4fa4027dc/cover"/>
     <episode-num system="xmltv_ns">2025.433.0</episode-num>
     <episode-num system="onscreen">S2026E434</episode-num>
@@ -1312,7 +1328,7 @@
   </programme>
   <programme channel="sky.premier.uk" start="20261202130000 +0000" stop="20261202133000 +0000">
     <title lang="en">PL: Coventry v Ipswich Highlights</title>
-    <desc lang="en">Coventry City play host to Ipswich Town at the CBS Arena in the Premier League. (01.12)</desc>
+    <desc lang="en">Two of this season's promoted sides Coventry City and Ipswich Town - locked on 12 points apiece 12 games into the Premier League - go head to head at the CBS Arena. (01.12)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1f324a3a-63ba-4093-a5fe-eaa4fa4027dc/cover"/>
     <episode-num system="xmltv_ns">2025.433.0</episode-num>
     <episode-num system="onscreen">S2026E434</episode-num>
@@ -1331,7 +1347,7 @@
   </programme>
   <programme channel="sky.premier.uk" start="20261202160000 +0000" stop="20261202163000 +0000">
     <title lang="en">PL: Coventry v Ipswich Highlights</title>
-    <desc lang="en">Coventry City play host to Ipswich Town at the CBS Arena in the Premier League. (01.12)</desc>
+    <desc lang="en">Two of this season's promoted sides Coventry City and Ipswich Town - locked on 12 points apiece 12 games into the Premier League - go head to head at the CBS Arena. (01.12)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1f324a3a-63ba-4093-a5fe-eaa4fa4027dc/cover"/>
     <episode-num system="xmltv_ns">2025.433.0</episode-num>
     <episode-num system="onscreen">S2026E434</episode-num>
@@ -1357,29 +1373,22 @@
   </programme>
   <programme channel="sky.premier.uk" start="20261202180000 +0000" stop="20261202231500 +0000">
     <title lang="en">Live PL: Newcastle v Man United</title>
-    <desc lang="en">Newcastle United play host to Manchester United at St James' Park in the Premier League.</desc>
+    <desc lang="en">Mauricio Pochettino's Manchester United make a midweek trip to Tyneside following Sunday's miserable defeat, facing a Newcastle side who stunned high-flying Brighton on Sunday.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8089cb45-3ec6-4358-993b-055a4e9002a4/cover"/>
   </programme>
   <programme channel="sky.premier.uk" start="20261202231500 +0000" stop="20261202234500 +0000">
     <title lang="en">PL: Manchester City v Leeds Hlts</title>
-    <desc lang="en">Manchester City play host to Leeds United at the Etihad Stadium in the Premier League. (02.12)</desc>
+    <desc lang="en">Searching for their first win in five Premier League outings, Enzo Maresca's City - fresh from a controversial draw with the Gunners - return to the Etihad to face an in-form Leeds. (02.12)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a1721db4-ae7c-4072-bdb1-20c328c9cea0/cover"/>
     <episode-num system="xmltv_ns">2025.434.0</episode-num>
     <episode-num system="onscreen">S2026E435</episode-num>
   </programme>
   <programme channel="sky.premier.uk" start="20261202234500 +0000" stop="20261203001500 +0000">
     <title lang="en">PL: Newcastle v Man United Hlts</title>
-    <desc lang="en">Newcastle United play host to Manchester United at St James' Park in the Premier League. (02.12)</desc>
+    <desc lang="en">Mauricio Pochettino's Manchester United make a midweek trip to Tyneside following Sunday's miserable defeat, facing a Newcastle side who stunned high-flying Brighton on Sunday. (02.12)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/abeb004d-b3e4-4982-88d0-ed2a62563c34/cover"/>
     <episode-num system="xmltv_ns">2025.435.0</episode-num>
     <episode-num system="onscreen">S2026E436</episode-num>
-  </programme>
-  <programme channel="sky.football.uk" start="20261129180000 +0000" stop="20261130003000 +0000">
-    <title lang="en">Live NFL RedZone</title>
-    <desc lang="en">Follow the full story from a packed Sunday of action in the National Football League with all the key moments, live stats, analysis and more.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7b17d05b-e9f9-4689-8b9a-0dc42cf557c3/cover"/>
-    <episode-num system="xmltv_ns">2025.20.0</episode-num>
-    <episode-num system="onscreen">S2026E21</episode-num>
   </programme>
   <programme channel="sky.football.uk" start="20261130003000 +0000" stop="20261130004500 +0000">
     <title lang="en">SPFL 26/27: Hearts v Celtic</title>
@@ -2151,7 +2160,7 @@
   </programme>
   <programme channel="sky.football.uk" start="20261202180000 +0000" stop="20261202231500 +0000">
     <title lang="en">Live PL: Brentford v Arsenal</title>
-    <desc lang="en">Brentford play host to Arsenal at the Gtech Community Stadium in the Premier League.</desc>
+    <desc lang="en">Premier League pacesetters Arsenal bid to maintain a six-point lead at the top with a trip to London rivals Brentford, who put four past Manchester United over the weekend.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0d5c2341-8bf4-48ae-a16c-ef7948a90527/cover"/>
   </programme>
   <programme channel="sky.football.uk" start="20261202231500 +0000" stop="20261202233000 +0000">
@@ -2519,7 +2528,7 @@
   </programme>
   <programme channel="sky.tennis.uk" start="20261202180000 +0000" stop="20261202231500 +0000">
     <title lang="en">Live PL: Bournemouth v Brighton</title>
-    <desc lang="en">Bournemouth play host to Brighton at the Vitality Stadium in the Premier League.</desc>
+    <desc lang="en">Breathing down the necks of their South Coast rivals, the Premier League's form team Bournemouth take on Brighton at the Vitality Stadium. The Seagulls have lost two on the spin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6716697f-91f7-4530-a274-483617e19a87/cover"/>
   </programme>
   <programme channel="sky.tennis.uk" start="20261202231500 +0000" stop="20261202234500 +0000">
@@ -2796,47 +2805,40 @@
     <desc lang="en">The F1 Show positions itself at the centre of the Qatar Grand Prix, providing a sneak peek of the paddock and the personalities involved at the heart of the race.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7f9ddc84-46da-4086-9ca0-005ce0ee1950/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261201120000 +0000" stop="20261201140000 +0000">
+  <programme channel="sky.f1.uk" start="20261201120000 +0000" stop="20261201141500 +0000">
     <title lang="en">Qatar F1 GP: Qualifying</title>
     <desc lang="en">The starting grid for the Qatar Grand Prix is set with F1 qualifying as the drivers attempt to battle their way through to the Q3 top-10 shootout for a shot at pole position. (28.11)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/99f6e989-518b-4fdc-9442-8daf29ea9ec3/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261201140000 +0000" stop="20261201143000 +0000">
+  <programme channel="sky.f1.uk" start="20261201141500 +0000" stop="20261201144500 +0000">
     <title lang="en">Ted's Quali Notebook: Qatar</title>
     <desc lang="en">Ted Kravitz is live as he gathers reaction from inside the paddock and reviews all the biggest stories from qualifying at the Qatar Grand Prix.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/de6689f6-4195-4548-bb2c-11010d772b9a/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261201143000 +0000" stop="20261201164500 +0000">
+  <programme channel="sky.f1.uk" start="20261201144500 +0000" stop="20261201165500 +0000">
     <title lang="en">Qatar F1 Grand Prix</title>
     <desc lang="en">It's lights out at Lusail International Circuit for the 2026 Qatar Grand Prix. Mercedes' George Russell lines up in pole ahead of teammate Kimi Antonelli and McLaren's Lando Norris. (29.11)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/56894c56-5879-4f0c-8150-afbb23983140/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261201164500 +0000" stop="20261201171500 +0000">
+  <programme channel="sky.f1.uk" start="20261201165500 +0000" stop="20261201172500 +0000">
     <title lang="en">Ted's Notebook: Qatar</title>
     <desc lang="en">Ted Kravitz is live following the Qatar Grand Prix, as he shares his thoughts on the race while gathering reaction from the paddock.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4e37b902-2798-47c2-b026-071522c0aa42/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261201171500 +0000" stop="20261201173000 +0000">
-    <title lang="en">Simon &amp; Naomi with Liam Lawson</title>
-    <desc lang="en">Sky F1 pair Simon Lazenby and Naomi Schiff join Kiwi driver Liam Lawson of the Racing Bulls for a chat about his 2026 F1 campaign and much more.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f8d6b3f3-b208-49ac-ac9d-acfe29e84055/cover"/>
+  <programme channel="sky.f1.uk" start="20261201172500 +0000" stop="20261201173000 +0000">
+    <title lang="en">Isack Hadjar on Senna</title>
+    <desc lang="en">Red Bull man Isack Hadjar chats to Sky F1's Naomi Schiff about his admiration for the iconic Ayrton Senna.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5f2072bd-f07f-4d6b-9011-20750fb535d7/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261201173000 +0000" stop="20261201185000 +0000">
+  <programme channel="sky.f1.uk" start="20261201173000 +0000" stop="20261201191500 +0000">
     <title lang="en">Qatar F2: Feature Race</title>
     <desc lang="en">The FIA Formula 2 Championship brings its weekend programme at Lusail International Circuit to a close with a Feature Race. Ugo Ugochukwu leads from the start.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9e23be55-8928-4dfd-876a-3a0a09615b9e/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261201185000 +0000" stop="20261201190000 +0000">
-    <title lang="en">Kimi Antonelli - World Champion</title>
-    <desc lang="en">A special feature dedicated to Formula 1's youngest-ever world champion Kimi Antonelli, who clinched the title with a podium finish at the Mexico City Grand Prix.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/50660bb3-8fc3-48cd-8c53-cc876dde72c0/cover"/>
-  </programme>
-  <programme channel="sky.f1.uk" start="20261201190000 +0000" stop="20261201193000 +0000">
-    <title lang="en">Weekend Wrapped</title>
-    <desc lang="en">Throughout each round of the F1 Academy campaign, revisit each pivotal moment with a recap of the racing in the all-female category. Here, the season-ending stop in Las Vegas.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2b1ac1b1-5962-4ff6-9026-456b35f25060/cover"/>
-    <episode-num system="xmltv_ns">2025.57.0</episode-num>
-    <episode-num system="onscreen">S2026E58</episode-num>
+  <programme channel="sky.f1.uk" start="20261201191500 +0000" stop="20261201193000 +0000">
+    <title lang="en">Simon &amp; Naomi with Liam Lawson</title>
+    <desc lang="en">Sky F1 pair Simon Lazenby and Naomi Schiff join Kiwi driver Liam Lawson of the Racing Bulls for a chat about his 2026 F1 campaign and much more.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/f8d6b3f3-b208-49ac-ac9d-acfe29e84055/cover"/>
   </programme>
   <programme channel="sky.f1.uk" start="20261201193000 +0000" stop="20261201203000 +0000">
     <title lang="en">Mexico City F1 GP Highlights</title>
@@ -2938,45 +2940,40 @@
     <desc lang="en">It's lights out at Lusail International Circuit for the 2026 Qatar Grand Prix. Mercedes' George Russell lines up in pole ahead of teammate Kimi Antonelli and McLaren's Lando Norris. (29.11)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e14e6ad1-843d-4a0b-a980-80fd6b27357c/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261202110000 +0000" stop="20261202131500 +0000">
+  <programme channel="sky.f1.uk" start="20261202110000 +0000" stop="20261202131000 +0000">
     <title lang="en">Qatar F1 Grand Prix</title>
     <desc lang="en">It's lights out at Lusail International Circuit for the 2026 Qatar Grand Prix. Mercedes' George Russell lines up in pole ahead of teammate Kimi Antonelli and McLaren's Lando Norris. (29.11)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/56894c56-5879-4f0c-8150-afbb23983140/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261202131500 +0000" stop="20261202134500 +0000">
+  <programme channel="sky.f1.uk" start="20261202131000 +0000" stop="20261202134000 +0000">
     <title lang="en">Ted's Notebook: Qatar</title>
     <desc lang="en">Ted Kravitz is live following the Qatar Grand Prix, as he shares his thoughts on the race while gathering reaction from the paddock.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4e37b902-2798-47c2-b026-071522c0aa42/cover"/>
+  </programme>
+  <programme channel="sky.f1.uk" start="20261202134000 +0000" stop="20261202134500 +0000">
+    <title lang="en">Isack Hadjar on Senna</title>
+    <desc lang="en">Red Bull man Isack Hadjar chats to Sky F1's Naomi Schiff about his admiration for the iconic Ayrton Senna.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5f2072bd-f07f-4d6b-9011-20750fb535d7/cover"/>
   </programme>
   <programme channel="sky.f1.uk" start="20261202134500 +0000" stop="20261202140000 +0000">
     <title lang="en">Simon &amp; Naomi with Liam Lawson</title>
     <desc lang="en">Sky F1 pair Simon Lazenby and Naomi Schiff join Kiwi driver Liam Lawson of the Racing Bulls for a chat about his 2026 F1 campaign and much more.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f8d6b3f3-b208-49ac-ac9d-acfe29e84055/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261202140000 +0000" stop="20261202150500 +0000">
+  <programme channel="sky.f1.uk" start="20261202140000 +0000" stop="20261202151000 +0000">
     <title lang="en">Qatar F2: Sprint</title>
     <desc lang="en">The penultimate FIA F2 Sprint Race of the season gets underway in Lusail. Martinius Stenshorne takes reverse-grid pole after finishing 10th in qualifying.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/064c233e-cbe1-4790-b233-f40b95babcc4/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261202150500 +0000" stop="20261202151500 +0000">
-    <title lang="en">Kimi Antonelli - World Champion</title>
-    <desc lang="en">A special feature dedicated to Formula 1's youngest-ever world champion Kimi Antonelli, who clinched the title with a podium finish at the Mexico City Grand Prix.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/50660bb3-8fc3-48cd-8c53-cc876dde72c0/cover"/>
+  <programme channel="sky.f1.uk" start="20261202151000 +0000" stop="20261202151500 +0000">
+    <title lang="en">Isack Hadjar on Senna</title>
+    <desc lang="en">Red Bull man Isack Hadjar chats to Sky F1's Naomi Schiff about his admiration for the iconic Ayrton Senna.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5f2072bd-f07f-4d6b-9011-20750fb535d7/cover"/>
   </programme>
-  <programme channel="sky.f1.uk" start="20261202151500 +0000" stop="20261202163500 +0000">
+  <programme channel="sky.f1.uk" start="20261202151500 +0000" stop="20261202170000 +0000">
     <title lang="en">Qatar F2: Feature Race</title>
     <desc lang="en">The FIA Formula 2 Championship brings its weekend programme at Lusail International Circuit to a close with a Feature Race. Ugo Ugochukwu leads from the start.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9e23be55-8928-4dfd-876a-3a0a09615b9e/cover"/>
-  </programme>
-  <programme channel="sky.f1.uk" start="20261202163500 +0000" stop="20261202164500 +0000">
-    <title lang="en">Arvid Lindblad Talks to Karun</title>
-    <desc lang="en">Sky F1's Karun Chandhok sits down for a chat with Arvid Lindblad - whose seat with the Racing Bulls has been confirmed for 2027.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/96e364be-65a6-4a7c-9695-a4c7aa564ae9/cover"/>
-  </programme>
-  <programme channel="sky.f1.uk" start="20261202164500 +0000" stop="20261202170000 +0000">
-    <title lang="en">Simon &amp; Naomi with Liam Lawson</title>
-    <desc lang="en">Sky F1 pair Simon Lazenby and Naomi Schiff join Kiwi driver Liam Lawson of the Racing Bulls for a chat about his 2026 F1 campaign and much more.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f8d6b3f3-b208-49ac-ac9d-acfe29e84055/cover"/>
   </programme>
   <programme channel="sky.f1.uk" start="20261202170000 +0000" stop="20261202180000 +0000">
     <title lang="en">Qatar F1 GP Highlights</title>
@@ -2985,7 +2982,7 @@
   </programme>
   <programme channel="sky.f1.uk" start="20261202180000 +0000" stop="20261202231500 +0000">
     <title lang="en">Live PL: Aston Villa v Everton</title>
-    <desc lang="en">Aston Villa play host to Everton at Villa Park in the Premier League.</desc>
+    <desc lang="en">Unai Emery's Villa go in search of a first victory since late October in a midweek contest with Everton. The Toffees claimed a much-deserved point in the weekend's Merseyside derby.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5e7f0370-202a-4c25-973f-5061ff9ac1d7/cover"/>
   </programme>
   <programme channel="sky.f1.uk" start="20261202231500 +0000" stop="20261203014500 +0000">
@@ -3172,7 +3169,12 @@
     <desc lang="en">Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/81da5b83-d109-48bb-9d08-b072d369fd1c/cover"/>
   </programme>
-  <programme channel="sky.news.uk" start="20261201070000 +0000" stop="20261201080000 +0000">
+  <programme channel="sky.news.uk" start="20261201070000 +0000" stop="20261201073000 +0000">
+    <title lang="en">Sky Sports Breakfast</title>
+    <desc lang="en">Stay across the biggest sports stories this morning with a wrap-up of the headlines.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/16ad674d-3dbf-4533-8116-9f0339b1c760/cover"/>
+  </programme>
+  <programme channel="sky.news.uk" start="20261201073000 +0000" stop="20261201080000 +0000">
     <title lang="en">Sky Sports Breakfast</title>
     <desc lang="en">Stay across the biggest sports stories this morning with a wrap-up of the headlines.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/16ad674d-3dbf-4533-8116-9f0339b1c760/cover"/>
@@ -3369,11 +3371,6 @@
     <desc lang="en">Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/eb312a72-8f11-48d0-8610-393aeef430f9/cover"/>
   </programme>
-  <programme channel="sky.racing.uk" start="20261129190000 +0000" stop="20261130004500 +0000">
-    <title lang="en">Stateside Live</title>
-    <desc lang="en">Live US racing from Laurel Park, Gulfstream, Woodbine, Belmont, Churchill Downs, Mountaineer, Mahoning Valley and Del Mar.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/68deac0e-492d-43b6-85cd-fbbfb576bd4b/cover"/>
-  </programme>
   <programme channel="sky.racing.uk" start="20261130004500 +0000" stop="20261130010000 +0000">
     <title lang="en">Unbridled With Matt And Paddy</title>
     <desc lang="en">Matt Chapman and Paddy Brennan discuss the week's big talking points from the National Hunt season.</desc>
@@ -3519,25 +3516,40 @@
     <desc lang="en">Stay across the biggest sports stories this morning with a wrap-up of the headlines.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b106ea82-37c4-4e3e-a576-762deeb5a02a/cover"/>
   </programme>
-  <programme channel="sky.racing.uk" start="20261202100000 +0000" stop="20261202103000 +0000">
-    <title lang="en">For the Love of the Racehorse</title>
-    <desc lang="en">To celebrate all things great about the racehorse, four Sky Sports Racing presenters take us inside their homes to highlight the love and care racehorses receive in retirement.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/55fc6cad-2d2a-47ad-ad41-4c389c571a72/cover"/>
+  <programme channel="sky.racing.uk" start="20261202100000 +0000" stop="20261202101500 +0000">
+    <title lang="en">Eddie Greatrex: Comeback Kid</title>
+    <desc lang="en">Forced to retire at 23 battling pain every day, jockey Eddy Greatrex has made a remarkable return to the saddle in the form of his life as he fights to reignite his career.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8af9bd10-1529-4303-a5ee-68ca1324fbe7/cover"/>
   </programme>
-  <programme channel="sky.racing.uk" start="20261202103000 +0000" stop="20261202133000 +0000">
+  <programme channel="sky.racing.uk" start="20261202101500 +0000" stop="20261202103000 +0000">
+    <title lang="en">Unbridled With Matt And Paddy</title>
+    <desc lang="en">Matt Chapman and Paddy Brennan discuss the week's big talking points from the National Hunt season.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/f0489147-dd12-4732-896b-c3e0ab90adaa/cover"/>
+  </programme>
+  <programme channel="sky.racing.uk" start="20261202103000 +0000" stop="20261202131500 +0000">
     <title lang="en">International Raceday Live</title>
     <desc lang="en">Live French racing from Cagnes Sur Mer and Deauville as well as greyhound racing. A look ahead to this afternoons Flat UK racing.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2009053a-bdcc-4adc-a708-a2ec698b0a62/cover"/>
   </programme>
-  <programme channel="sky.racing.uk" start="20261202133000 +0000" stop="20261202190000 +0000">
+  <programme channel="sky.racing.uk" start="20261202131500 +0000" stop="20261202200000 +0000">
     <title lang="en">Raceday Live</title>
     <desc lang="en">Live Racing: John Hunt presents action from Southwell with Simon Mapletoft and Newcastle with Andrew Thornton.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/27660c7f-f47f-44ca-bd4a-72333faaef3b/cover"/>
   </programme>
-  <programme channel="sky.racing.uk" start="20261202190000 +0000" stop="20261202223000 +0000">
+  <programme channel="sky.racing.uk" start="20261202200000 +0000" stop="20261202220000 +0000">
     <title lang="en">Stateside Live</title>
     <desc lang="en">Live US racing from Mahoning Valley, Tampa Bay Downs and Turf Paradise.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fa82eb40-0484-4f8e-a47e-2d53048d6faf/cover"/>
+  </programme>
+  <programme channel="sky.racing.uk" start="20261202220000 +0000" stop="20261202221500 +0000">
+    <title lang="en">Unbridled With Matt And Paddy</title>
+    <desc lang="en">Matt Chapman and Paddy Brennan discuss the week's big talking points from the National Hunt season.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/f0489147-dd12-4732-896b-c3e0ab90adaa/cover"/>
+  </programme>
+  <programme channel="sky.racing.uk" start="20261202221500 +0000" stop="20261202223000 +0000">
+    <title lang="en">Eddie Greatrex: Comeback Kid</title>
+    <desc lang="en">Forced to retire at 23 battling pain every day, jockey Eddy Greatrex has made a remarkable return to the saddle in the form of his life as he fights to reignite his career.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8af9bd10-1529-4303-a5ee-68ca1324fbe7/cover"/>
   </programme>
   <programme channel="sky.racing.uk" start="20261202223000 +0000" stop="20261202230000 +0000">
     <title lang="en">For the Love of the Racehorse</title>
@@ -3548,13 +3560,6 @@
     <title lang="en">Sky Sports News</title>
     <desc lang="en">Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/eb312a72-8f11-48d0-8610-393aeef430f9/cover"/>
-  </programme>
-  <programme channel="sky.mix.uk" start="20261129173000 +0000" stop="20261130003000 +0000">
-    <title lang="en">Live NFL RedZone</title>
-    <desc lang="en">Follow the full story from a packed Sunday of action in the National Football League with all the key moments, live stats, analysis and more.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7b17d05b-e9f9-4689-8b9a-0dc42cf557c3/cover"/>
-    <episode-num system="xmltv_ns">2025.20.0</episode-num>
-    <episode-num system="onscreen">S2026E21</episode-num>
   </programme>
   <programme channel="sky.mix.uk" start="20261130003000 +0000" stop="20261130004500 +0000">
     <title lang="en">Darts Gold: Grand Slam Final 2012</title>
@@ -3891,7 +3896,7 @@
     <icon src="https://images.metadata.sky.com/pd-image/5fdb5337-7a4a-3714-9669-3a87c5793560/cover"/>
   </programme>
   <programme channel="sky.mix.uk" start="20261201080500 +0000" stop="20261201111000 +0000">
-    <title lang="en">Live WBBL Knockout TBD v TBD</title>
+    <title lang="en">Live WBBL Melbourne.R v Brisbane.H</title>
     <desc lang="en">The Women's Big Bash League knockouts get underway with a Knockout clash. The winner here advances to the Challenger.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/eedf9436-c603-41b7-b84a-c2526cd5e50f/cover"/>
   </programme>
@@ -3920,7 +3925,7 @@
     <icon src="https://images.metadata.sky.com/pd-image/712d853d-4de0-4f80-8427-e560c553c6c9/cover"/>
   </programme>
   <programme channel="sky.mix.uk" start="20261201130000 +0000" stop="20261201160000 +0000">
-    <title lang="en">WBBL Knockout TBD v TBD</title>
+    <title lang="en">WBBL Melbourne.R v Beisbane.H</title>
     <desc lang="en">The Women's Big Bash League knockouts get underway with a Knockout clash. The winner here advances to the Challenger.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/eedf9436-c603-41b7-b84a-c2526cd5e50f/cover"/>
   </programme>
@@ -4140,22 +4145,24 @@
     <episode-num system="xmltv_ns">2022.2.0</episode-num>
     <episode-num system="onscreen">S2023E3</episode-num>
   </programme>
-  <programme channel="sky.mix.uk" start="20261202130000 +0000" stop="20261202140000 +0000">
-    <title lang="en">NFL Highlights</title>
-    <desc lang="en">Improving to 2-1 last weekend with victory on home soil over the New York Jets, Detroit's next NFL test comes on the road as Jahmyr Gibbs and co take on the Carolina Panthers. (04.10)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/feb92cac-813a-493c-a1db-bd650740da52/cover"/>
-    <episode-num system="xmltv_ns">2025.225.0</episode-num>
-    <episode-num system="onscreen">S2026E226</episode-num>
+  <programme channel="sky.mix.uk" start="20261202130000 +0000" stop="20261202133000 +0000">
+    <title lang="en">Women's T20 World Cup Hlts</title>
+    <desc lang="en">At the Oval, hosts England play reigning champions New Zealand in their final group-stage game at the ICC Women's T20 World Cup. England have secured their place in the last four. (27.06)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2481e6ed-5485-466c-b37e-8e66c6a7d623/cover"/>
   </programme>
-  <programme channel="sky.mix.uk" start="20261202140000 +0000" stop="20261202150000 +0000">
-    <title lang="en">Spanish F1 Highlights</title>
-    <desc lang="en">It's lights out for the Spanish Grand Prix, taking place at the brand-new Madring. Lando Norris starts from pole with Kimi Antonelli joining the Brit on the front row. (13.09)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/738c74fa-a34c-46d6-ae19-ad346f9a1dad/cover"/>
+  <programme channel="sky.mix.uk" start="20261202133000 +0000" stop="20261202143000 +0000">
+    <title lang="en">Live ICC Women's Champions Trophy</title>
+    <desc lang="en">This is Sky Sports Mix HD</desc>
+  </programme>
+  <programme channel="sky.mix.uk" start="20261202143000 +0000" stop="20261202150000 +0000">
+    <title lang="en">Women's T20 World Cup Hlts</title>
+    <desc lang="en">England's sternest Women's T20 World Cup test awaits as an unbeaten West Indies arrive at Lord's. The hosts' record also remains unblemished, having collected three wins themselves. (24.06)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3ec0ee95-b314-4366-8d71-432707990e91/cover"/>
   </programme>
   <programme channel="sky.mix.uk" start="20261202150000 +0000" stop="20261202153000 +0000">
     <title lang="en">Women's T20 World Cup Hlts</title>
-    <desc lang="en">A chance for India to bounce back having relinquished their unbeaten start to the hands of South Africa as the 50-over world champions meet an impressive Bangladesh in Manchester. (25.06)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e47f7491-84af-43ca-9c7b-8e91b0974364/cover"/>
+    <desc lang="en">England attempt to overcome a huge hurdle in pursuit of a first Women's T20 World Cup title since 2009 - favourites Australia. Both teams won all six matches en route to the final. (05.07)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8297def1-f0e5-43b9-9030-f77a4cb9b9c7/cover"/>
   </programme>
   <programme channel="sky.mix.uk" start="20261202153000 +0000" stop="20261202154500 +0000">
     <title lang="en">The Hundred Highlights</title>
@@ -4196,7 +4203,7 @@
   </programme>
   <programme channel="sky.mix.uk" start="20261202200000 +0000" stop="20261202220000 +0000">
     <title lang="en">NBA: Knicks @ Bulls</title>
-    <desc lang="en">The Chicago Bulls take on the reigning NBA champions New York Knicks during the 2026-27 regular season.</desc>
+    <desc lang="en">The Chicago Bulls take on the New York Knicks during the 2026-27 regular season. The 12-8 reigning champions New York have suffered two defeats on the spin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5ae53ea7-b981-45de-9e0e-731ba3626110/cover"/>
   </programme>
   <programme channel="sky.mix.uk" start="20261202220000 +0000" stop="20261202230000 +0000">
@@ -4388,15 +4395,15 @@
     <desc lang="en">Revisit the final of the 2017 ICC Women's Cricket World Cup, as England - hosts of the tournament - clashed with 2005 runners-up India at Lord's. England were targeting title number four.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f1fa745e-8da5-45f9-bc7c-ea41a866fc3e/cover"/>
   </programme>
-  <programme channel="sky.cricket.uk" start="20261201034500 +0000" stop="20261201040000 +0000">
+  <programme channel="sky.cricket.uk" start="20261201034500 +0000" stop="20261201040001 +0000">
     <title lang="en">ICC Women's WC: NZ v ENG 2009</title>
     <desc lang="en">At the 2009 ICC Women's Cricket World Cup held in Australia, England met New Zealand in the final as Claire Taylor and co were targeting a third World Cup title.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4ea814d2-8a09-3a81-93ea-a46366ba6a78/cover"/>
   </programme>
-  <programme channel="sky.cricket.uk" start="20261201040000 +0000" stop="20261201050000 +0000">
-    <title lang="en">WBBL Brisbane.H v Perth.S Hlts</title>
-    <desc lang="en">The Scorchers look to maintain their momentum heading into the business end of the campaign, traveling to face a struggling Brisbane Heat side in the WBBL. (29.11)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f1bbffe1-4128-4098-8e4b-fd0a222d99fd/cover"/>
+  <programme channel="sky.cricket.uk" start="20261201040001 +0000" stop="20261201050000 +0000">
+    <title lang="en">ICC Men's WC'27: Countdown</title>
+    <desc lang="en">The countdown to the next ICC Men's Cricket World Cup is on. As the groups and fixtures are revealed, join this special broadcast unpacking all the tournament's key details.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/978c8def-7728-4038-b29b-97f2905a931c/cover"/>
   </programme>
   <programme channel="sky.cricket.uk" start="20261201050000 +0000" stop="20261201060000 +0000">
     <title lang="en">WBBL Adelaide.S v Hobart.H Hlts</title>
@@ -4408,38 +4415,43 @@
     <desc lang="en">Neck and neck six games into the WBBL season, Adelaide Strikers and Melbourne Renegades collide. Melbourne carry the winning momentum heading into this contest at the Adelaide Oval. (20.11)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c9de8933-23b1-4225-a030-efce089312eb/cover"/>
   </programme>
-  <programme channel="sky.cricket.uk" start="20261201070000 +0000" stop="20261201080000 +0000">
-    <title lang="en">Tri-Series Sri Lanka v England Hlts</title>
-    <desc lang="en">England's second 50-over match in the tri-series, held in Pakistan, sees Harry Brook's men take on Sri Lanka - the same side they overcame last month on English soil. (22.10)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bae47853-2e1f-47bc-b377-8a3818a78a7d/cover"/>
+  <programme channel="sky.cricket.uk" start="20261201070000 +0000" stop="20261201073000 +0000">
+    <title lang="en">Ashes Memories</title>
+    <desc lang="en">Former England captain Charlotte Edwards remembers her experiences of playing in the Women's Ashes. During her captaincy, England won the Ashes on three occasions.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/69f62125-ecf8-4505-8af6-5dc26e4a369d/cover"/>
   </programme>
-  <programme channel="sky.cricket.uk" start="20261201080000 +0000" stop="20261201080500 +0000">
-    <title lang="en">The Best of The WBBL</title>
-    <desc lang="en">A look back at a memorable encounter from the 2022 season of the Women's Big Bash League, as the Adelaide Strikers went toe to toe with the Brisbane Heat.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5fdb5337-7a4a-3714-9669-3a87c5793560/cover"/>
-  </programme>
-  <programme channel="sky.cricket.uk" start="20261201080500 +0000" stop="20261201110000 +0000">
-    <title lang="en">Live WBBL Knockout TBD v TBD</title>
-    <desc lang="en">The Women's Big Bash League knockouts get underway with a Knockout clash. The winner here advances to the Challenger.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eedf9436-c603-41b7-b84a-c2526cd5e50f/cover"/>
-  </programme>
-  <programme channel="sky.cricket.uk" start="20261201110000 +0000" stop="20261201193000 +0000">
+  <programme channel="sky.cricket.uk" start="20261201073000 +0000" stop="20261201160000 +0000">
     <title lang="en">Live 1st ODI SA V BAN</title>
     <desc lang="en">South Africa's hosting duties continue with the opening ODI in a three-match series against a touring Bangladesh - set to stay for a further three 20-over match-ups.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a96e5f97-876a-4112-82c8-a38703377c88/cover"/>
   </programme>
-  <programme channel="sky.cricket.uk" start="20261201193000 +0000" stop="20261201194500 +0000">
+  <programme channel="sky.cricket.uk" start="20261201160000 +0000" stop="20261201161500 +0000">
     <title lang="en">ICC Women's WC: AUS v ENG 2013</title>
     <desc lang="en">At the 2013 ICC Women's Cricket World Cup in India, revisit England's contest with Australia during the Super Six stage of the competition.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/02aa8328-e700-40b9-9fa7-573fe68d23fd/cover"/>
   </programme>
-  <programme channel="sky.cricket.uk" start="20261201194500 +0000" stop="20261201200000 +0000">
+  <programme channel="sky.cricket.uk" start="20261201161500 +0000" stop="20261201163000 +0000">
     <title lang="en">ICC Women's WC: ENG v SA 2017</title>
     <desc lang="en">At the 2017 ICC Women's Cricket World Cup in England, the hosts met South Africa in the semi-final.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/38a2968f-ca12-49fe-861d-6f322901eae6/cover"/>
   </programme>
+  <programme channel="sky.cricket.uk" start="20261201170000 +0000" stop="20261201180000 +0000">
+    <title lang="en">WBBL Melbourne.R v Brisbane.H Hlts</title>
+    <desc lang="en">The Women's Big Bash League knockouts get underway with a Knockout clash. The winner here advances to the Challenger. (01.12)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/19b53382-9488-4731-87b4-269e14966ef2/cover"/>
+  </programme>
+  <programme channel="sky.cricket.uk" start="20261201180000 +0000" stop="20261201190000 +0000">
+    <title lang="en">Tri-Series Sri Lanka v England Hlts</title>
+    <desc lang="en">England's second 50-over match in the tri-series, held in Pakistan, sees Harry Brook's men take on Sri Lanka - the same side they overcame last month on English soil. (22.10)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/bae47853-2e1f-47bc-b377-8a3818a78a7d/cover"/>
+  </programme>
+  <programme channel="sky.cricket.uk" start="20261201190000 +0000" stop="20261201200000 +0000">
+    <title lang="en">1st ODI SA v BAN Highlights</title>
+    <desc lang="en">South Africa's hosting duties continue with the opening ODI in a three-match series against a touring Bangladesh - set to stay for a further three 20-over match-ups. (01.12)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a013d6a9-5d88-468c-b64d-d547a5385531/cover"/>
+  </programme>
   <programme channel="sky.cricket.uk" start="20261201200000 +0000" stop="20261201210000 +0000">
-    <title lang="en">WBBL Knockout Highlights</title>
+    <title lang="en">WBBL Melbourne.R v Brisbane.H Hlts</title>
     <desc lang="en">The Women's Big Bash League knockouts get underway with a Knockout clash. The winner here advances to the Challenger. (01.12)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/19b53382-9488-4731-87b4-269e14966ef2/cover"/>
   </programme>
@@ -4449,7 +4461,7 @@
     <icon src="https://images.metadata.sky.com/pd-image/a013d6a9-5d88-468c-b64d-d547a5385531/cover"/>
   </programme>
   <programme channel="sky.cricket.uk" start="20261201220000 +0000" stop="20261201230000 +0000">
-    <title lang="en">WBBL Knockout Highlights</title>
+    <title lang="en">WBBL Melbourne.R v Brisbane.H Hlts</title>
     <desc lang="en">The Women's Big Bash League knockouts get underway with a Knockout clash. The winner here advances to the Challenger. (01.12)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/19b53382-9488-4731-87b4-269e14966ef2/cover"/>
   </programme>
@@ -4504,7 +4516,7 @@
     <icon src="https://images.metadata.sky.com/pd-image/c9de8933-23b1-4225-a030-efce089312eb/cover"/>
   </programme>
   <programme channel="sky.cricket.uk" start="20261202080000 +0000" stop="20261202090000 +0000">
-    <title lang="en">WBBL Knockout Highlights</title>
+    <title lang="en">WBBL Melbourne.R v Brisbane.H Hlts</title>
     <desc lang="en">The Women's Big Bash League knockouts get underway with a Knockout clash. The winner here advances to the Challenger. (01.12)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/19b53382-9488-4731-87b4-269e14966ef2/cover"/>
   </programme>
@@ -4523,25 +4535,34 @@
     <desc lang="en">The countdown to the next ICC Men's Cricket World Cup is on. As the groups and fixtures are revealed, join this special broadcast unpacking all the tournament's key details.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e028b53b-51a2-42c0-b1be-84758ae5ca36/cover"/>
   </programme>
-  <programme channel="sky.cricket.uk" start="20261202120000 +0000" stop="20261202130000 +0000">
-    <title lang="en">1st ODI SA v BAN Highlights</title>
-    <desc lang="en">South Africa's hosting duties continue with the opening ODI in a three-match series against a touring Bangladesh - set to stay for a further three 20-over match-ups. (01.12)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a013d6a9-5d88-468c-b64d-d547a5385531/cover"/>
+  <programme channel="sky.cricket.uk" start="20261202120000 +0000" stop="20261202123000 +0000">
+    <title lang="en">Women's T20 World Cup Hlts</title>
+    <desc lang="en">England's sternest Women's T20 World Cup test awaits as an unbeaten West Indies arrive at Lord's. The hosts' record also remains unblemished, having collected three wins themselves. (24.06)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3ec0ee95-b314-4366-8d71-432707990e91/cover"/>
   </programme>
-  <programme channel="sky.cricket.uk" start="20261202130000 +0000" stop="20261202140000 +0000">
-    <title lang="en">1st ODI England v India Highlights</title>
-    <desc lang="en">India's white-ball tour of England continues at Edgbaston with the opening ODI in a three-match series. Harry Brook's men carry momentum from victory in the T20I series just gone. (14.07)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/07dc5a31-22c6-4158-aa3c-c73de10d53c4/cover"/>
+  <programme channel="sky.cricket.uk" start="20261202123000 +0000" stop="20261202130000 +0000">
+    <title lang="en">Women's T20 World Cup Hlts</title>
+    <desc lang="en">At the Oval, hosts England play reigning champions New Zealand in their final group-stage game at the ICC Women's T20 World Cup. England have secured their place in the last four. (27.06)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2481e6ed-5485-466c-b37e-8e66c6a7d623/cover"/>
   </programme>
-  <programme channel="sky.cricket.uk" start="20261202140000 +0000" stop="20261202150000 +0000">
-    <title lang="en">2nd ODI England v India Highlights</title>
-    <desc lang="en">England and India meet in Cardiff for the second ODI in a three-match series. (16.07)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cfcf6ea4-abf2-4b98-9414-c2c1a170b215/cover"/>
+  <programme channel="sky.cricket.uk" start="20261202130000 +0000" stop="20261202133000 +0000">
+    <title lang="en">Women's T20 World Cup Hlts</title>
+    <desc lang="en">Winning all five of their group games, England meet South Africa in the semi-finals of the Women's T20 World Cup. South Africa have finished runners-up in the last two editions. (02.07)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7075fad2-8290-49ec-adcf-992ece289412/cover"/>
+  </programme>
+  <programme channel="sky.cricket.uk" start="20261202133000 +0000" stop="20261202143000 +0000">
+    <title lang="en">Live ICC Women's Champions Trophy</title>
+    <icon src="https://images.metadata.sky.com/pd-image/e6147e43-a03e-4333-8abf-ddc6fb094499/cover"/>
+  </programme>
+  <programme channel="sky.cricket.uk" start="20261202143000 +0000" stop="20261202150000 +0000">
+    <title lang="en">Women's T20 World Cup Hlts</title>
+    <desc lang="en">England attempt to overcome a huge hurdle in pursuit of a first Women's T20 World Cup title since 2009 - favourites Australia. Both teams won all six matches en route to the final. (05.07)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8297def1-f0e5-43b9-9030-f77a4cb9b9c7/cover"/>
   </programme>
   <programme channel="sky.cricket.uk" start="20261202150000 +0000" stop="20261202160000 +0000">
-    <title lang="en">3rd ODI England v India Highlights</title>
-    <desc lang="en">England and India meet at Lord's for the final ODI over their three-match series. Thanks to England's four-wicket win in the second ODI, today's finale is a series decider. (19.07)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8b855785-eb1d-4854-ad1d-68ad43f86d6e/cover"/>
+    <title lang="en">ICC Men's WC'27: Countdown</title>
+    <desc lang="en">The countdown to the next ICC Men's Cricket World Cup is on. As the groups and fixtures are revealed, join this special broadcast unpacking all the tournament's key details.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e028b53b-51a2-42c0-b1be-84758ae5ca36/cover"/>
   </programme>
   <programme channel="sky.cricket.uk" start="20261202160000 +0000" stop="20261202170000 +0000">
     <title lang="en">1st ODI SA v BAN Highlights</title>
@@ -4555,12 +4576,12 @@
   </programme>
   <programme channel="sky.cricket.uk" start="20261202180000 +0000" stop="20261202213000 +0000">
     <title lang="en">Live PL: Chelsea v Crystal Palace</title>
-    <desc lang="en">Chelsea play host to Crystal Palace at Stamford Bridge in the Premier League.</desc>
+    <desc lang="en">A chance for Xabi Alonso and Chelsea to get back on track as the Blues, slipping to three consecutive Premier League defeats, welcome bottom-of-the-table Palace to Stamford Bridge.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8436e865-9adf-4d0d-b6cf-921a716275f7/cover"/>
   </programme>
   <programme channel="sky.cricket.uk" start="20261202213000 +0000" stop="20261202231500 +0000">
     <title lang="en">Live PL: Bournemouth v Brighton</title>
-    <desc lang="en">Bournemouth play host to Brighton at the Vitality Stadium in the Premier League.</desc>
+    <desc lang="en">Breathing down the necks of their South Coast rivals, the Premier League's form team Bournemouth take on Brighton at the Vitality Stadium. The Seagulls have lost two on the spin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6716697f-91f7-4530-a274-483617e19a87/cover"/>
   </programme>
   <programme channel="sky.cricket.uk" start="20261202231500 +0000" stop="20261202233000 +0000">
@@ -4638,7 +4659,7 @@
   <programme channel="tnt1" start="20261130163000 +0000" stop="20261130173000 +0000">
     <title lang="en">CC Mariners v Auckland</title>
     <desc lang="en">Action from the A-League as Central Coast Mariners take on Auckland FC at Polytec Stadium. Can the Mariners end their winless start to the season?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c32bcffd-58c5-4952-bed5-3de128f04b54/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/ee1439d7-968c-466f-8a2c-81b96293f4a0/cover"/>
   </programme>
   <programme channel="tnt1" start="20261130173000 +0000" stop="20261130183000 +0000">
     <title lang="en">Premier League Review</title>
@@ -4768,7 +4789,7 @@
   </programme>
   <programme channel="tnt1" start="20261201223000 +0000" stop="20261201224500 +0000">
     <title lang="en">MotoGP Rewind: Valencia 2026</title>
-    <desc lang="en">We rewind to the finale of the 2026 MotoGP season at Circuit Ricardo Tormo in Valencia.</desc>
+    <desc lang="en">We rewind to the finale of the 2026 MotoGP season at Circuit Ricardo Tormo in Valencia. Could eight-time champion Marc Marquez end his campaign on a high?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f4d0fc43-0456-4268-afa7-84b6b4601c0f/cover"/>
   </programme>
   <programme channel="tnt1" start="20261201224500 +0000" stop="20261201234500 +0000">
@@ -4836,7 +4857,7 @@
   </programme>
   <programme channel="tnt1" start="20261202080000 +0000" stop="20261202114500 +0000">
     <title lang="en">Live 5th T20: Australia v England</title>
-    <desc lang="en">England round off their white-ball tour Down Under with a final showdown against Australia at Manuka Oval.</desc>
+    <desc lang="en">Tom Banton captains England for the first time as the tourists, already 3-1 up, face Australia in the fifth and final T20 international at Manuka Oval in Canberra.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/33277041-a877-4e46-a92d-6e8f4b564d1c/cover"/>
   </programme>
   <programme channel="tnt1" start="20261202114500 +0000" stop="20261202120000 +0000">
@@ -4873,11 +4894,9 @@
     <episode-num system="onscreen">S2026E6</episode-num>
   </programme>
   <programme channel="tnt1" start="20261202173000 +0000" stop="20261202180000 +0000">
-    <title lang="en">Premier League Stories</title>
-    <desc lang="en">A round-up of all the news from the Premier League.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ed838381-0ebe-4ac1-98e1-7700d6e16158/cover"/>
-    <episode-num system="xmltv_ns">5.26.0</episode-num>
-    <episode-num system="onscreen">S6E27</episode-num>
+    <title lang="en">PL Stories: Park Ji-Sung</title>
+    <desc lang="en">Four-time Premier League winner Park Ji-sung reflects on his early years in Japan, the move to Europe that took him to PSV Eindhoven and how he earned his chance at Manchester United.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3bf64d34-e0be-41ed-9f5a-b7f3ae7767e0/cover"/>
   </programme>
   <programme channel="tnt1" start="20261202180000 +0000" stop="20261202183000 +0000">
     <title lang="en">TNT Sports Reload</title>
@@ -4888,7 +4907,7 @@
   </programme>
   <programme channel="tnt1" start="20261202183000 +0000" stop="20261202184500 +0000">
     <title lang="en">MotoGP Rewind: Valencia 2026</title>
-    <desc lang="en">We rewind to the finale of the 2026 MotoGP season at Circuit Ricardo Tormo in Valencia.</desc>
+    <desc lang="en">We rewind to the finale of the 2026 MotoGP season at Circuit Ricardo Tormo in Valencia. Could eight-time champion Marc Marquez end his campaign on a high?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f4d0fc43-0456-4268-afa7-84b6b4601c0f/cover"/>
   </programme>
   <programme channel="tnt1" start="20261202184500 +0000" stop="20261202190000 +0000">
@@ -5210,15 +5229,13 @@
     <episode-num system="onscreen">S26E12</episode-num>
   </programme>
   <programme channel="tnt2" start="20261201193000 +0000" stop="20261201200000 +0000">
-    <title lang="en">Premier League Stories</title>
-    <desc lang="en">A round-up of all the news from the Premier League.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ed838381-0ebe-4ac1-98e1-7700d6e16158/cover"/>
-    <episode-num system="xmltv_ns">5.26.0</episode-num>
-    <episode-num system="onscreen">S6E27</episode-num>
+    <title lang="en">PL Stories: Park Ji-Sung</title>
+    <desc lang="en">Four-time Premier League winner Park Ji-sung reflects on his early years in Japan, the move to Europe that took him to PSV Eindhoven and how he earned his chance at Manchester United.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5680bf9d-24ef-40cc-8719-29bb592bfc49/cover"/>
   </programme>
   <programme channel="tnt2" start="20261201200000 +0000" stop="20261201210000 +0000">
     <title lang="en">2nd Test: New Zealand v India</title>
-    <desc lang="en">Action from day five of the second Test between New Zealand and India at the Hagley Oval in Christchurch.</desc>
+    <desc lang="en">Everything is still possible on day five in Christchurch, as India chase a record-equalling 418 to win the series and New Zealand hunt nine wickets for victory.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ef29833a-97c7-40fd-8d89-de01d504c76d/cover"/>
   </programme>
   <programme channel="tnt2" start="20261201210000 +0000" stop="20261201220000 +0000">
@@ -5330,7 +5347,7 @@
   </programme>
   <programme channel="tnt2" start="20261202093000 +0000" stop="20261202134500 +0000">
     <title lang="en">Live ILT20 Knight Riders v Vipers</title>
-    <desc lang="en">Action from the 2026 DP World ILT20 as Abu Dhabi Knight Riders take on Desert Vipers at the Zayed Cricket Stadium.</desc>
+    <desc lang="en">Defending champions Desert Vipers travel to Abu Dhabi to take on the Knight Riders in the first of their two DP World ILT20 league-phase meetings.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ef3cb7ab-8db0-4c23-965b-765ccfc25d2d/cover"/>
   </programme>
   <programme channel="tnt2" start="20261202134500 +0000" stop="20261202140000 +0000">
@@ -5342,7 +5359,7 @@
   </programme>
   <programme channel="tnt2" start="20261202140000 +0000" stop="20261202181500 +0000">
     <title lang="en">Live ILT20: Capitals v MI Emirates</title>
-    <desc lang="en">2026 DP World ILT20 action as Dubai Capitals and MI Emirates face off at the Dubai International Cricket Stadium.</desc>
+    <desc lang="en">Action from Dubai as the Capitals face MI Emirates, beaten in last season's final, in the first of their two DP World ILT20 league-phase meetings.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/074945ce-dd02-4d24-be08-e2d3352716ba/cover"/>
   </programme>
   <programme channel="tnt2" start="20261202181500 +0000" stop="20261202183000 +0000">
@@ -5378,18 +5395,13 @@
   </programme>
   <programme channel="tnt2" start="20261202223000 +0000" stop="20261202233000 +0000">
     <title lang="en">Australia v England - 5th T20</title>
-    <desc lang="en">England round off their white-ball tour Down Under with a final showdown against Australia at Manuka Oval.</desc>
+    <desc lang="en">Tom Banton captains England for the first time as the tourists, already 3-1 up, face Australia in the fifth and final T20 international at Manuka Oval in Canberra.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/105fa115-27f9-4b3f-8e5e-2963970d409d/cover"/>
   </programme>
   <programme channel="tnt2" start="20261202233000 +0000" stop="20261203000000 +0000">
     <title lang="en">ILT20 Highlights</title>
     <desc lang="en">Highlights from the 2026 DP World ILT20 clash between Abu Dhabi Knight Riders and Desert Vipers.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/23fae6d9-483f-4e62-8562-aabd44c5b747/cover"/>
-  </programme>
-  <programme channel="tnt3" start="20261129190000 +0000" stop="20261129230000 +0000">
-    <title lang="en">Live Snooker: UK Championship</title>
-    <desc lang="en">Action from the York Barbican as last year's beaten finalist Judd Trump faces Hossein Vafaei in the evening session on day two of the UK Championship.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/08699060-74d8-4e9e-ae63-55e585169550/cover"/>
   </programme>
   <programme channel="tnt3" start="20261129230000 +0000" stop="20261129233000 +0000">
     <title lang="en">Alpine Skiing World Cup</title>
@@ -5747,7 +5759,7 @@
   <programme channel="tnt3" start="20261201233000 +0000" stop="20261202000000 +0000">
     <title lang="en">ILT20 Highlights</title>
     <desc lang="en">Highlights from the 2026 DP World ILT20 as Gulf Giants face Sharjah Warriorz.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/998e9e2c-ba9e-43ef-9b85-abaedfc595a4/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/a54a885b-2e54-4455-82b2-cdbaa269e8bc/cover"/>
   </programme>
   <programme channel="tnt3" start="20261202000000 +0000" stop="20261202010000 +0000">
     <title lang="en">MLB Plays of the Week</title>
@@ -5776,7 +5788,7 @@
   </programme>
   <programme channel="tnt3" start="20261202050000 +0000" stop="20261202060000 +0000">
     <title lang="en">2nd Test: New Zealand v India</title>
-    <desc lang="en">It's back to the Hagley Oval in Christchurch for Day Five of the 2nd Test between New Zealand and India.</desc>
+    <desc lang="en">Everything is still possible on day five in Christchurch, as India chase a record-equalling 418 to win the series and New Zealand hunt nine wickets for victory.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ef29833a-97c7-40fd-8d89-de01d504c76d/cover"/>
   </programme>
   <programme channel="tnt3" start="20261202060000 +0000" stop="20261202063000 +0000">
@@ -5816,18 +5828,18 @@
   </programme>
   <programme channel="tnt3" start="20261202093000 +0000" stop="20261202100000 +0000">
     <title lang="en">Alpine Skiing World Cup</title>
-    <desc lang="en">Action from the men's super G, part of the 2026 FIS Alpine Skiing World Cup in Copper Mountain, Colorado.</desc>
+    <desc lang="en">Run one of the giant slalom at Copper Mountain in Colorado, part of the men's FIS Alpine Skiing World Cup.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/883574cc-c29f-4aa1-afa3-e4136b29185f/cover"/>
   </programme>
   <programme channel="tnt3" start="20261202100000 +0000" stop="20261202103000 +0000">
     <title lang="en">Alpine Skiing World Cup</title>
-    <desc lang="en">Run one of the giant slalom at Copper Mountain in Colorado, part of the men's FIS Alpine Skiing World Cup.</desc>
+    <desc lang="en">Action from run two of the giant slalom, part of the 2026 men's FIS Alpine Skiing World Cup in Copper Mountain, Colorado.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/98b68e65-fb92-451b-a2a8-3c50a40c33cc/cover"/>
   </programme>
   <programme channel="tnt3" start="20261202103000 +0000" stop="20261202110000 +0000">
-    <title lang="en">Alpine Skiing World Cup</title>
-    <desc lang="en">Action from run two of the giant slalom, part of the 2026 men's FIS Alpine Skiing World Cup in Copper Mountain, Colorado.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/11c9db86-de14-4cba-8bbf-b19a0e2f0b81/cover"/>
+    <title lang="en">Man Utd v Galatasaray 1993/94</title>
+    <desc lang="en">We revisit the second leg of the 1993/94 UEFA Champions League second round tie between Manchester United and Galatasaray at Old Trafford. The controversial first leg finished 3-3.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c1dab89f-0272-485f-89a4-b205c5d2f787/cover"/>
   </programme>
   <programme channel="tnt3" start="20261202110000 +0000" stop="20261202113000 +0000">
     <title lang="en">Manchester United v Porto 1996/97</title>
@@ -5882,7 +5894,7 @@
   </programme>
   <programme channel="tnt3" start="20261202233000 +0000" stop="20261202234500 +0000">
     <title lang="en">MotoGP Rewind: Valencia 2026</title>
-    <desc lang="en">We rewind to the finale of the 2026 MotoGP season at Circuit Ricardo Tormo in Valencia.</desc>
+    <desc lang="en">We rewind to the finale of the 2026 MotoGP season at Circuit Ricardo Tormo in Valencia. Could eight-time champion Marc Marquez end his campaign on a high?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f4d0fc43-0456-4268-afa7-84b6b4601c0f/cover"/>
   </programme>
   <programme channel="tnt3" start="20261202234500 +0000" stop="20261203004500 +0000">
@@ -6196,7 +6208,7 @@
   </programme>
   <programme channel="tnt4" start="20261201123000 +0000" stop="20261201133000 +0000">
     <title lang="en">2nd Test: New Zealand v India</title>
-    <desc lang="en">Action from day five of the second Test between New Zealand and India at the Hagley Oval in Christchurch.</desc>
+    <desc lang="en">Everything is still possible on day five in Christchurch, as India chase a record-equalling 418 to win the series and New Zealand hunt nine wickets for victory.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ef29833a-97c7-40fd-8d89-de01d504c76d/cover"/>
   </programme>
   <programme channel="tnt4" start="20261201133000 +0000" stop="20261201140000 +0000">
@@ -6278,18 +6290,18 @@
   </programme>
   <programme channel="tnt4" start="20261202020000 +0000" stop="20261202023000 +0000">
     <title lang="en">Alpine Skiing World Cup</title>
-    <desc lang="en">Action from the men's super G, part of the 2026 FIS Alpine Skiing World Cup in Copper Mountain, Colorado.</desc>
+    <desc lang="en">Run one of the giant slalom at Copper Mountain in Colorado, part of the men's FIS Alpine Skiing World Cup.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/883574cc-c29f-4aa1-afa3-e4136b29185f/cover"/>
   </programme>
   <programme channel="tnt4" start="20261202023000 +0000" stop="20261202030000 +0000">
     <title lang="en">Alpine Skiing World Cup</title>
-    <desc lang="en">Run one of the giant slalom at Copper Mountain in Colorado, part of the men's FIS Alpine Skiing World Cup.</desc>
+    <desc lang="en">Action from run two of the giant slalom, part of the 2026 men's FIS Alpine Skiing World Cup in Copper Mountain, Colorado.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/98b68e65-fb92-451b-a2a8-3c50a40c33cc/cover"/>
   </programme>
   <programme channel="tnt4" start="20261202030000 +0000" stop="20261202033000 +0000">
-    <title lang="en">Alpine Skiing World Cup</title>
-    <desc lang="en">Action from run two of the giant slalom, part of the 2026 men's FIS Alpine Skiing World Cup in Copper Mountain, Colorado.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/11c9db86-de14-4cba-8bbf-b19a0e2f0b81/cover"/>
+    <title lang="en">It's A Numbers Game</title>
+    <desc lang="en">Pedal Power takes us inside the extraordinary world of cycling - from the epic Grand Tours and brutal mountain-bike courses to the explosive world of BMX.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/280e2fb0-a59f-4cfb-b89d-f36da8e647dc/cover"/>
   </programme>
   <programme channel="tnt4" start="20261202033000 +0000" stop="20261202051500 +0000">
     <title lang="en">UFC Reloaded</title>
@@ -8342,7 +8354,7 @@
     <episode-num system="onscreen">S4E5</episode-num>
   </programme>
   <programme channel="5Star.uk" start="20261201210000 +0000" stop="20261201220000 +0000">
-    <title lang="en">Shocking Emergency Calls</title>
+    <title lang="en">Most Shocking Emergency Calls</title>
     <desc lang="en">The horrific story of Travis the chimpanzee's brutal attack that changed lives forever, a chilling call from an online predator, and a work shift that became a life-or-death situation.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1ad3f594-4212-43b4-9539-36b71b8a2ef4/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -8865,7 +8877,7 @@
     <episode-num system="onscreen">S4E5</episode-num>
   </programme>
   <programme channel="5StarPlus1.uk" start="20261201220000 +0000" stop="20261201230000 +0000">
-    <title lang="en">Shocking Emergency Calls</title>
+    <title lang="en">Most Shocking Emergency Calls</title>
     <desc lang="en">The horrific story of Travis the chimpanzee's brutal attack that changed lives forever, a chilling call from an online predator, and a work shift that became a life-or-death situation.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1ad3f594-4212-43b4-9539-36b71b8a2ef4/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -9244,35 +9256,10 @@
     <title lang="en">Teleshopping</title>
     <desc lang="en">Shop by phone from the comfort of your home.</desc>
   </programme>
-  <programme channel="5USA.uk" start="20261201060100 +0000" stop="20261201063100 +0000">
-    <title lang="en">This is 5 USA</title>
-    <desc lang="en">This is 5 USA</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1e87730d-f210-4d88-95c5-4018fa937016/cover"/>
-  </programme>
-  <programme channel="5USA.uk" start="20261201063100 +0000" stop="20261201070100 +0000">
-    <title lang="en">This is 5 USA</title>
-    <desc lang="en">This is 5 USA</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4fd209d8-3d83-4016-a768-142e027ddf1e/cover"/>
-  </programme>
-  <programme channel="5USA.uk" start="20261201070100 +0000" stop="20261201073100 +0000">
-    <title lang="en">This is 5 USA</title>
-    <desc lang="en">This is 5 USA</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/70306a14-3ece-486e-86fa-efea0450fef0/cover"/>
-  </programme>
-  <programme channel="5USA.uk" start="20261201073100 +0000" stop="20261201080100 +0000">
-    <title lang="en">This is 5 USA</title>
-    <desc lang="en">This is 5 USA</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1db06803-f637-40b2-bb04-37609c9f1906/cover"/>
-  </programme>
-  <programme channel="5USA.uk" start="20261201080100 +0000" stop="20261201083100 +0000">
-    <title lang="en">This is 5 USA</title>
-    <desc lang="en">This is 5 USA</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a51d0f5b-340b-47b8-954a-0b35082931df/cover"/>
-  </programme>
-  <programme channel="5USA.uk" start="20261201083100 +0000" stop="20261201090000 +0000">
-    <title lang="en">This is 5 USA</title>
-    <desc lang="en">This is 5 USA</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c9d2e6d6-5809-45fe-91eb-9c87b47936bf/cover"/>
+  <programme channel="5USA.uk" start="20261201060000 +0000" stop="20261201090000 +0000">
+    <title lang="en">Ideal World Shopping</title>
+    <desc lang="en">Ideal World Shopping - For All Your Shopping Needs</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8feb9021-63da-3aa2-bbb2-a3cc1d776c73/cover"/>
   </programme>
   <programme channel="5USA.uk" start="20261201090000 +0000" stop="20261201092000 +0000">
     <title lang="en">Cops</title>
@@ -9732,35 +9719,10 @@
     <title lang="en">Teleshopping</title>
     <desc lang="en">Shop by phone from the comfort of your home.</desc>
   </programme>
-  <programme channel="5USAPlus1.uk" start="20261201070000 +0000" stop="20261201073000 +0000">
-    <title lang="en">This is 5 USA +1</title>
-    <desc lang="en">This is 5 USA +1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/08f3933a-eb4d-4a64-bbea-1c7c62092fac/cover"/>
-  </programme>
-  <programme channel="5USAPlus1.uk" start="20261201073000 +0000" stop="20261201080000 +0000">
-    <title lang="en">This is 5 USA +1</title>
-    <desc lang="en">This is 5 USA +1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1976e261-4ca6-4876-866a-bb8ea57fe906/cover"/>
-  </programme>
-  <programme channel="5USAPlus1.uk" start="20261201080000 +0000" stop="20261201083000 +0000">
-    <title lang="en">This is 5 USA +1</title>
-    <desc lang="en">This is 5 USA +1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a0c66cf7-e60d-407a-ab6a-077f049144d6/cover"/>
-  </programme>
-  <programme channel="5USAPlus1.uk" start="20261201083000 +0000" stop="20261201090000 +0000">
-    <title lang="en">This is 5 USA +1</title>
-    <desc lang="en">This is 5 USA +1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/259f8d81-4935-4e36-923d-942a5b7f7277/cover"/>
-  </programme>
-  <programme channel="5USAPlus1.uk" start="20261201090000 +0000" stop="20261201093000 +0000">
-    <title lang="en">This is 5 USA +1</title>
-    <desc lang="en">This is 5 USA +1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ec38f577-c573-49e2-856b-00a348d6f8ca/cover"/>
-  </programme>
-  <programme channel="5USAPlus1.uk" start="20261201093000 +0000" stop="20261201100000 +0000">
-    <title lang="en">This is 5 USA +1</title>
-    <desc lang="en">This is 5 USA +1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3f79b608-0c3e-4030-bd30-0e6736866920/cover"/>
+  <programme channel="5USAPlus1.uk" start="20261201070000 +0000" stop="20261201100000 +0000">
+    <title lang="en">Ideal World Shopping</title>
+    <desc lang="en">Ideal World Shopping - For All Your Shopping Needs</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8feb9021-63da-3aa2-bbb2-a3cc1d776c73/cover"/>
   </programme>
   <programme channel="5USAPlus1.uk" start="20261201100000 +0000" stop="20261201102000 +0000">
     <title lang="en">Cops</title>
@@ -10790,7 +10752,7 @@
   </programme>
   <programme channel="BBCAlba.uk" start="20261130210000 +0000" stop="20261130213000 +0000">
     <title lang="en">Eòrpa/European Current Affairs</title>
-    <desc lang="en">11/16. Eòrpa reports on some of the most important issues from Scotland and across Europe.</desc>
+    <desc lang="en">11/16. Catherine Macleod travels across the Highlands and Islands to meet those struggling with the rising cost of living.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/78cbfb9b-c27d-4ebe-92c1-49f9372cc93d/cover"/>
     <episode-num system="xmltv_ns">33.10.0</episode-num>
     <episode-num system="onscreen">S34E11</episode-num>
@@ -11465,30 +11427,15 @@
     <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2a056d8c-765e-4fab-8a62-0d35c1a93b48/cover"/>
   </programme>
-  <programme channel="BBCNews.uk" start="20261130143000 +0000" stop="20261130144500 +0000">
-    <title lang="en">Business Today - NYSE Opening Bell</title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from New York and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3564e1b5-c139-4a7f-9a11-589dcc57c50f/cover"/>
+  <programme channel="BBCNews.uk" start="20261130143000 +0000" stop="20261130153000 +0000">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c5deb5fc-c51a-4175-92e0-7706daa5e86b/cover"/>
   </programme>
-  <programme channel="BBCNews.uk" start="20261130144500 +0000" stop="20261130150000 +0000">
-    <title lang="en">BBC News Now</title>
-    <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/77db9af0-af52-4d5c-a55e-8c212ae58c61/cover"/>
-  </programme>
-  <programme channel="BBCNews.uk" start="20261130150000 +0000" stop="20261130153000 +0000">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/34ad069c-b76e-4696-b82b-ed1989fc6568/cover"/>
-  </programme>
-  <programme channel="BBCNews.uk" start="20261130153000 +0000" stop="20261130160000 +0000">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/61ab0af5-c508-4926-baa2-6f32864241d4/cover"/>
-  </programme>
-  <programme channel="BBCNews.uk" start="20261130160000 +0000" stop="20261130163000 +0000">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6ddbef6e-0036-4bdf-b089-8ae33817d1eb/cover"/>
+  <programme channel="BBCNews.uk" start="20261130153000 +0000" stop="20261130163000 +0000">
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/dff56858-3e57-45de-8b06-92ca25d3a948/cover"/>
   </programme>
   <programme channel="BBCNews.uk" start="20261130163000 +0000" stop="20261130164500 +0000">
     <title lang="en">Business Today</title>
@@ -12109,7 +12056,7 @@
   </programme>
   <programme channel="BBCOneChannelIslands.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -12194,7 +12141,7 @@
   </programme>
   <programme channel="BBCOneChannelIslands.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneChannelIslands.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -12565,7 +12512,7 @@
   </programme>
   <programme channel="BBCOneEast.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -12650,7 +12597,7 @@
   </programme>
   <programme channel="BBCOneEast.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneEast.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -13021,7 +12968,7 @@
   </programme>
   <programme channel="BBCOneEastMidlands.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -13106,7 +13053,7 @@
   </programme>
   <programme channel="BBCOneEastMidlands.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneEastMidlands.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -13477,7 +13424,7 @@
   </programme>
   <programme channel="BBCOneLondonHD.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -13562,7 +13509,7 @@
   </programme>
   <programme channel="BBCOneLondonHD.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneLondonHD.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -13933,7 +13880,7 @@
   </programme>
   <programme channel="BBCOneNorthEastCumbria.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -14018,7 +13965,7 @@
   </programme>
   <programme channel="BBCOneNorthEastCumbria.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneNorthEastCumbria.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -14389,7 +14336,7 @@
   </programme>
   <programme channel="BBCOneNorthWest.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -14474,7 +14421,7 @@
   </programme>
   <programme channel="BBCOneNorthWest.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneNorthWest.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -14845,7 +14792,7 @@
   </programme>
   <programme channel="BBCOneNorthernIreland.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -14930,7 +14877,7 @@
   </programme>
   <programme channel="BBCOneNorthernIreland.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneNorthernIreland.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -15116,7 +15063,7 @@
   </programme>
   <programme channel="BBCOneNorthernIreland.uk" start="20261201224000 +0000" stop="20261201234000 +0000">
     <title lang="en">Spotlight</title>
-    <desc lang="en">Decades into Northern Ireland's peace process, dissident republican groups are attracting a new generation to their cause. Jennifer O'Leary investigates.</desc>
+    <desc lang="en">The New IRA tried to launch a bomb offensive in 2026 - Jennifer O'Leary investigates the attempted attacks and wider dissident republican efforts to appeal to a new generation.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/152053aa-c829-4bdc-8378-a6cf95c4ff93/cover"/>
   </programme>
   <programme channel="BBCOneNorthernIreland.uk" start="20261201234000 +0000" stop="20261202012000 +0000">
@@ -15301,7 +15248,7 @@
   </programme>
   <programme channel="BBCOneScotHD.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -15386,7 +15333,7 @@
   </programme>
   <programme channel="BBCOneScotHD.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneScotHD.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -15441,7 +15388,7 @@
   </programme>
   <programme channel="BBCOneScotHD.uk" start="20261201005500 +0000" stop="20261201012500 +0000">
     <title lang="en">Scotcast</title>
-    <desc lang="en">Conversation about Scotland's biggest news stories, hosted by Martin Geissler.</desc>
+    <desc lang="en">Martin Geissler hears about growing opposition among Labour MPs towards the Rosebank oil field off Shetland.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c670d7a8-1f0c-4fcf-a321-952b3a56a900/cover"/>
   </programme>
   <programme channel="BBCOneScotHD.uk" start="20261201012500 +0000" stop="20261201013000 +0000">
@@ -15777,7 +15724,7 @@
   </programme>
   <programme channel="BBCOneSouth.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -15862,7 +15809,7 @@
   </programme>
   <programme channel="BBCOneSouth.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneSouth.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -16233,7 +16180,7 @@
   </programme>
   <programme channel="BBCOneSouthEast.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -16318,7 +16265,7 @@
   </programme>
   <programme channel="BBCOneSouthEast.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneSouthEast.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -16689,7 +16636,7 @@
   </programme>
   <programme channel="BBCOneSouthWest.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -16774,7 +16721,7 @@
   </programme>
   <programme channel="BBCOneSouthWest.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneSouthWest.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -17145,7 +17092,7 @@
   </programme>
   <programme channel="BBCOneWalesHD.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -17235,7 +17182,7 @@
   </programme>
   <programme channel="BBCOneWalesHD.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneWalesHD.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -17602,7 +17549,7 @@
   </programme>
   <programme channel="BBCOneWest.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -17687,7 +17634,7 @@
   </programme>
   <programme channel="BBCOneWest.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneWest.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -18058,7 +18005,7 @@
   </programme>
   <programme channel="BBCOneWestMidlands.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -18143,7 +18090,7 @@
   </programme>
   <programme channel="BBCOneWestMidlands.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneWestMidlands.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -18514,7 +18461,7 @@
   </programme>
   <programme channel="BBCOneYorksLincs.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -18599,7 +18546,7 @@
   </programme>
   <programme channel="BBCOneYorksLincs.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneYorksLincs.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -18970,7 +18917,7 @@
   </programme>
   <programme channel="BBCOneYorkshire.uk" start="20261130093000 +0000" stop="20261130104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">OJ Borg and Helen Skelton discover how to spot loan sharks, the best ways to dispute incorrect water bills and what to do to avoid parcel delivery problems.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a629e269-fdf5-46e4-969e-697ab144f42a/cover"/>
     <episode-num system="xmltv_ns">7.123.0</episode-num>
     <episode-num system="onscreen">S8E124</episode-num>
@@ -19055,7 +19002,7 @@
   </programme>
   <programme channel="BBCOneYorkshire.uk" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Rob Brydon, Steve Coogan and Professor Hannah Fry join Alex and Roman on the green sofa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/cover"/>
   </programme>
   <programme channel="BBCOneYorkshire.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
@@ -19477,14 +19424,24 @@
     <desc lang="en">Questions in the Northern Ireland Assembly in Stormont to the education minister, Paul Givan, on Monday 30 November.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f3fe0822-23bf-422e-9a3f-93e56d3be7ce/cover"/>
   </programme>
-  <programme channel="BBCParliament.uk" start="20261130143000 +0000" stop="20261130153000 +0000">
+  <programme channel="BBCParliament.uk" start="20261130143000 +0000" stop="20261130155500 +0000">
     <title lang="en">Live Defence Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Wes Streeting, the defence secretary, and his team of ministers on Monday 30 November.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1443dc1a-98c3-40b4-a595-3ac38b10f7d2/cover"/>
   </programme>
-  <programme channel="BBCParliament.uk" start="20261130153000 +0000" stop="20261130223000 +0000">
+  <programme channel="BBCParliament.uk" start="20261130155500 +0000" stop="20261130171000 +0000">
+    <title lang="en">Live School Curriculum Statement</title>
+    <desc lang="en">Coverage of the statement on curriculum and assessment reform with new vocational GCSEs.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d1015354-a004-4e4a-9e66-0b5a84dd6c80/cover"/>
+  </programme>
+  <programme channel="BBCParliament.uk" start="20261130171000 +0000" stop="20261130181000 +0000">
+    <title lang="en">Live DWP Cyber Incident Statement</title>
+    <desc lang="en">The statement on the cyber incident affecting Department of Work and Pensions' services.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d1015354-a004-4e4a-9e66-0b5a84dd6c80/cover"/>
+  </programme>
+  <programme channel="BBCParliament.uk" start="20261130181000 +0000" stop="20261130223000 +0000">
     <title lang="en">Live House of Commons</title>
-    <desc lang="en">Coverage of the day's proceedings in the House of Commons including the first day of debate on the committee stage of the Finance Bill, on Monday 30 November.</desc>
+    <desc lang="en">Coverage of the day's proceedings in the House of Commons, including the first day of debate on the committee stage of the Finance Bill, on Monday 30 November.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d1015354-a004-4e4a-9e66-0b5a84dd6c80/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261130223000 +0000" stop="20261130231500 +0000">
@@ -19497,20 +19454,50 @@
     <desc lang="en">Questions in the House of Lords to government ministers on Monday 30 November.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/70db1718-a209-41bf-8d72-ccb1424885b1/cover"/>
   </programme>
-  <programme channel="BBCParliament.uk" start="20261201000000 +0000" stop="20261201070000 +0000">
-    <title lang="en">House of Lords</title>
-    <desc lang="en">Business in the House of Lords including the fourth day of debate on the committee stage of the Representation of the People Bill, on Monday 30 November.</desc>
+  <programme channel="BBCParliament.uk" start="20261201000000 +0000" stop="20261201001500 +0000">
+    <title lang="en">House of Lords - DWP Cyber Incident Question</title>
+    <desc lang="en">The question on the cyber incident affecting Department of Work and Pensions' services.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/855fec7b-4a6d-49e3-93f3-307d5829a379/cover"/>
   </programme>
-  <programme channel="BBCParliament.uk" start="20261201070000 +0000" stop="20261201080000 +0000">
+  <programme channel="BBCParliament.uk" start="20261201001500 +0000" stop="20261201002500 +0000">
+    <title lang="en">House of Lords - Civil Service Pension Scheme Statement</title>
+    <desc lang="en">The statement on the UK Civil Service Pension Scheme and the performance of Capita.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/87e901eb-4819-400d-ac76-92f16459d5c2/cover"/>
+  </programme>
+  <programme channel="BBCParliament.uk" start="20261201002500 +0000" stop="20261201010500 +0000">
+    <title lang="en">House of Lords - COP31 Summit Statement</title>
+    <desc lang="en">Coverage of the statement in the House of Lords by energy security minister Baroness Curran on the COP31 climate change summit, on Monday 30 November.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b922a169-9f2c-4d09-8866-1bc34e82e197/cover"/>
+  </programme>
+  <programme channel="BBCParliament.uk" start="20261201010500 +0000" stop="20261201030500 +0000">
+    <title lang="en">House of Lords - Representation...</title>
+    <desc lang="en">...of the People Bill, Part 1. Coverage of the fourth day of debate in the House of Lords on the committee stage of the Representation of the People Bill, on Monday 30 November.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4a821b70-f19c-4ba0-b080-8c3c96384540/cover"/>
+  </programme>
+  <programme channel="BBCParliament.uk" start="20261201030500 +0000" stop="20261201050500 +0000">
+    <title lang="en">House of Lords - Representation...</title>
+    <desc lang="en">...of the People Bill, Part 2. Coverage of the fourth day of debate in the House of Lords on the committee stage of the Representation of the People Bill, on Monday 30 November.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/94c48ab2-5dfe-4c89-af47-696a43198f30/cover"/>
+  </programme>
+  <programme channel="BBCParliament.uk" start="20261201050500 +0000" stop="20261201064000 +0000">
+    <title lang="en">House of Lords - Representation...</title>
+    <desc lang="en">...of the People Bill, Part 3. Coverage of the fourth day of debate in the House of Lords on the committee stage of the Representation of the People Bill, on Monday 30 November.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7974be18-b03c-45ab-868a-21f78de26ec4/cover"/>
+  </programme>
+  <programme channel="BBCParliament.uk" start="20261201064000 +0000" stop="20261201080000 +0000">
     <title lang="en">Defence Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Wes Streeting, the defence secretary, and his team of ministers on Monday 30 November.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1443dc1a-98c3-40b4-a595-3ac38b10f7d2/cover"/>
   </programme>
-  <programme channel="BBCParliament.uk" start="20261201080000 +0000" stop="20261201103000 +0000">
-    <title lang="en">House of Commons</title>
-    <desc lang="en">Highlights of proceedings in the House of Commons from Monday 30 November.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/580d6fb3-17c8-4e15-a0d7-d8d6fa9a8257/cover"/>
+  <programme channel="BBCParliament.uk" start="20261201080000 +0000" stop="20261201084500 +0000">
+    <title lang="en">Northern Ireland Assembly - Finance Questions</title>
+    <desc lang="en">Questions in the Northern Ireland Assembly in Stormont to the finance minister, John O'Dowd, on Monday 30 November.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6f182e80-b3e5-44e3-878a-f4563c537776/cover"/>
+  </programme>
+  <programme channel="BBCParliament.uk" start="20261201084500 +0000" stop="20261201103000 +0000">
+    <title lang="en">Liaison Committee with Andy Burnham</title>
+    <desc lang="en">Coverage of the Liaison committee with evidence from the prime minister, Andy Burnham.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7ec53047-40fb-47b5-812f-8cd759e818aa/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261201103000 +0000" stop="20261201113000 +0000">
     <title lang="en">Live Defence Committee on UK Defence in the Gulf</title>
@@ -19818,7 +19805,7 @@
   </programme>
   <programme channel="BBCScotland.uk" start="20261130230000 +0000" stop="20261130233000 +0000">
     <title lang="en">Scotcast</title>
-    <desc lang="en">Conversation about Scotland's biggest news stories, hosted by Martin Geissler.</desc>
+    <desc lang="en">Martin Geissler hears about growing opposition among Labour MPs towards the Rosebank oil field off Shetland.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c670d7a8-1f0c-4fcf-a321-952b3a56a900/cover"/>
   </programme>
   <programme channel="BBCScotland.uk" start="20261130233000 +0000" stop="20261201000000 +0000">
@@ -20025,115 +20012,98 @@
   <programme channel="BBCThreeHD.uk" start="20261130173000 +0000" stop="20261130185800 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261130185800 +0000" stop="20261130192800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ff92c33f-ffd2-487a-b9d5-34d225cc6750/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261130185800 +0000" stop="20261130190000 +0000">
+    <title lang="en">This is BBC Three</title>
+    <desc lang="en">Programmes start at 7.00pm.</desc>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261130192800 +0000" stop="20261130195800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4bf759f6-f15c-41e6-a6c4-148705637f4f/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261130190000 +0000" stop="20261130190500 +0000">
+    <title lang="en">The Catch Up</title>
+    <desc lang="en">A round-up of the day's news.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5534b8f4-9033-4613-87f1-7882a085ec26/cover"/>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261130195800 +0000" stop="20261130202800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7bfab429-68aa-45f3-9a05-73af247bffff/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261130190500 +0000" stop="20261130193000 +0000">
+    <title lang="en">Horrible Histories: Naughty Napoleon Special</title>
+    <desc lang="en">Naughty Napoleon Special. The story of the great French leader Napoleon Bonaparte.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/14177d7e-8933-4842-85d0-de0260d3aec8/cover"/>
+    <episode-num system="xmltv_ns">5.4.0</episode-num>
+    <episode-num system="onscreen">S6E5</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261130202800 +0000" stop="20261130205800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b57f4c40-4da7-43bb-a8e0-7f8331c2183d/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261130193000 +0000" stop="20261130200000 +0000">
+    <title lang="en">Horrible Histories: Horrid Henry VIII Special</title>
+    <desc lang="en">Horrid Henry VIII Special. Rowan Atkinson stars as Henry VIII as he struggles with his boring dad and becomes king.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b9d30a42-ac43-4ae4-a806-2606af2d753e/cover"/>
+    <episode-num system="xmltv_ns">5.5.0</episode-num>
+    <episode-num system="onscreen">S6E6</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261130205800 +0000" stop="20261130212800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/469ef020-c834-4da4-9fbe-fe9276eeaed1/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261130200000 +0000" stop="20261130210000 +0000">
+    <title lang="en">Top Gear</title>
+    <desc lang="en">4/7. Jeremy Clarkson, Richard Hammond and James May attempt to build cool motorhomes. Contains language which some may find offensive.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3f535a1d-1434-4f1e-9f27-a5ceb786282e/cover"/>
+    <episode-num system="xmltv_ns">14.3.0</episode-num>
+    <episode-num system="onscreen">S15E4</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261130212800 +0000" stop="20261130215800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/78f6f96f-6037-428d-ae36-22edfbc3662b/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261130210000 +0000" stop="20261130220000 +0000">
+    <title lang="en">Top Gear</title>
+    <desc lang="en">1/6. Motoring show. Jeremy Clarkson subjects the Skoda Yeti to a remarkably thorough road test, while James May makes a rare visit to the test track in the insane Aerial Atom V8.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ca8480b3-52d8-45c7-bde2-d2686de3958f/cover"/>
+    <episode-num system="xmltv_ns">15.0.0</episode-num>
+    <episode-num system="onscreen">S16E1</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261130215800 +0000" stop="20261130222800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/05d4581f-329d-46c8-9818-202ffd349101/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261130220000 +0000" stop="20261130230000 +0000">
+    <title lang="en">Silent Witness</title>
+    <desc lang="en">9/10. When the bones of a young girl are found, everyone but Nikki is convinced it's a teenager who went missing two years ago. Contains some scenes which some viewers may find upsetting.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c6b87013-0c3f-42da-848b-a3543802f788/cover"/>
+    <episode-num system="xmltv_ns">10.8.0</episode-num>
+    <episode-num system="onscreen">S11E9</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261130222800 +0000" stop="20261130225800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/10c0887c-d0c1-4f34-b0e5-f3dec870c3f2/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261130230000 +0000" stop="20261201000000 +0000">
+    <title lang="en">Silent Witness</title>
+    <desc lang="en">10/10. Having fallen out with both the police and Clara's family, Nikki finds herself increasingly alone in her search for the killer. Contains some violence and upsetting scenes.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9b74471a-9853-49ec-b3fe-6ca899ad3907/cover"/>
+    <episode-num system="xmltv_ns">10.9.0</episode-num>
+    <episode-num system="onscreen">S11E10</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261130225800 +0000" stop="20261130232800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/706fe4a7-0455-424c-b0d6-7a8c98eead8f/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201000000 +0000" stop="20261201010000 +0000">
+    <title lang="en">Stacey Dooley: Down the K Hole</title>
+    <desc lang="en">Stacey Dooley spends four months with young ketamine addicts in a Stockport rehab. Contains some strong language and some upsetting scenes.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3e20c1b5-310b-4d68-87ce-fcd35fd92d1d/cover"/>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261130232800 +0000" stop="20261130235800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/54c92d78-113b-4e93-aa90-852047a4cc98/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201010000 +0000" stop="20261201013000 +0000">
+    <title lang="en">The Young Offenders</title>
+    <desc lang="en">1/6. Best pals Conor and Jock clash with their headmaster. Contains very strong language.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/59af871b-4db7-4199-90ef-5bdc97029542/cover"/>
+    <episode-num system="xmltv_ns">0.0.0</episode-num>
+    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261130235800 +0000" stop="20261201002800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/227f4bfa-7c71-4072-b763-2734f997770a/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201013000 +0000" stop="20261201020500 +0000">
+    <title lang="en">The Young Offenders</title>
+    <desc lang="en">2/6. The lads' friendships with the principal's daughters intensify, leading to a showdown. Contains strong language and adult humour.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b18b6f6c-4216-46ed-9285-2df1bb6d2df5/cover"/>
+    <episode-num system="xmltv_ns">0.1.0</episode-num>
+    <episode-num system="onscreen">S1E2</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201002800 +0000" stop="20261201005800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ee003202-83b2-46cc-aea1-2c892f9d125a/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201020500 +0000" stop="20261201023500 +0000">
+    <title lang="en">The Young Offenders</title>
+    <desc lang="en">3/6. The lads persuade the girls to spend a full day with them on a beautiful adventure. Contains very strong language.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/217e6d88-15d0-4d0d-b8b4-5b0cff89a96c/cover"/>
+    <episode-num system="xmltv_ns">0.2.0</episode-num>
+    <episode-num system="onscreen">S1E3</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201005800 +0000" stop="20261201012800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/887ef3c6-8e5a-47e4-9a64-3a5e92953240/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201023500 +0000" stop="20261201025000 +0000">
+    <title lang="en">Long Story Short: Beyond</title>
+    <desc lang="en">A shy 17-year-old outsider is marked for 'abduction' as part of a town's terrifying, annual tradition. He must evade capture and make it through the night. Contains some strong language.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9dc133ec-eb11-4c83-b84e-d9ca546eeb80/cover"/>
+    <episode-num system="xmltv_ns">0.3.0</episode-num>
+    <episode-num system="onscreen">S1E4</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201012800 +0000" stop="20261201015800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/62aea31d-fb83-494a-babb-cf6af0deb8c0/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201025000 +0000" stop="20261201040000 +0000">
+    <title lang="en">Doctor Who: Voyage of the Damned</title>
+    <desc lang="en">When disaster hits the Titanic, the Doctor uncovers a threat to the whole human race. Kylie Minogue guest stars.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/25ba696a-fc9b-4e45-b075-d8265f3c17dc/cover"/>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201015800 +0000" stop="20261201022800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/05d0f271-8329-4563-83d4-ef8e8c06deb5/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201022800 +0000" stop="20261201025800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6f90959b-3604-44e3-8f89-4526c9be030f/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201025800 +0000" stop="20261201032800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6cabed64-a9f5-4c4e-b5f7-900f3ef4c3b4/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201032800 +0000" stop="20261201035800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e7b87d7b-672e-4558-b9cf-0a81be571e96/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201035800 +0000" stop="20261201042800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0934348e-66c4-4f70-a043-e519fb499d1f/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201042800 +0000" stop="20261201045800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a4837cc1-f665-4386-a9ee-3fd0f59ba7e9/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201045800 +0000" stop="20261201052800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fce8a077-6d9f-452c-8db3-2813989c485a/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201052800 +0000" stop="20261201053000 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ec56afc0-574e-4072-8cac-46e1a9b191d1/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201040000 +0000" stop="20261201053000 +0000">
+    <title lang="en">This is BBC Three</title>
+    <desc lang="en">Programmes start at 7.00pm.</desc>
   </programme>
   <programme channel="BBCThreeHD.uk" start="20261201053000 +0000" stop="20261201113000 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
@@ -20144,115 +20114,80 @@
   <programme channel="BBCThreeHD.uk" start="20261201173000 +0000" stop="20261201185800 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201185800 +0000" stop="20261201192800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a7cc55ad-d996-4035-9187-435f61f32971/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201185800 +0000" stop="20261201190000 +0000">
+    <title lang="en">This is BBC Three</title>
+    <desc lang="en">Programmes start at 7.00pm.</desc>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201192800 +0000" stop="20261201195800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a9f7e7d7-c95c-4ba4-bee7-89a5b908f67e/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201190000 +0000" stop="20261201190500 +0000">
+    <title lang="en">The Catch Up</title>
+    <desc lang="en">A round-up of the day's news.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/f158d62d-230d-4100-ab89-faf751ce45c6/cover"/>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201195800 +0000" stop="20261201202800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dddab28a-93a3-4ac1-8cd2-f2b1ba6965a3/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201190500 +0000" stop="20261201193000 +0000">
+    <title lang="en">Horrible Histories: Crafty Cleopatra Special</title>
+    <desc lang="en">Crafty Cleopatra Special. An episode about the great Egyptian queen Cleopatra.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/1d8a6896-fc24-4fd0-bde1-4177cf6f99ae/cover"/>
+    <episode-num system="xmltv_ns">5.6.0</episode-num>
+    <episode-num system="onscreen">S6E7</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201202800 +0000" stop="20261201205800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8971d192-d2bc-4123-83e6-57e978b24d4a/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201193000 +0000" stop="20261201210000 +0000">
+    <title lang="en">Horrible Histories: The Movie</title>
+    <desc lang="en">A Roman boy and a Celtic girl get caught up in Boudicca's revolt against Nero's army. [2019]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4c502039-3f8e-47bb-9fc9-6990f57b8c0b/cover"/>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201205800 +0000" stop="20261201212800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9b48b9b7-acc7-4341-9058-b7ef4f48da43/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201210000 +0000" stop="20261201232500 +0000">
+    <title lang="en">Gladiator</title>
+    <desc lang="en">Maximus Decimus Meridius, favoured general of the Roman emperor, is betrayed and enslaved. Contains graphic violence and some upsetting scenes. [2000]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/0ce861e0-dd6a-45e3-89e4-7395d4e2a73e/cover"/>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201212800 +0000" stop="20261201215800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e855f516-90cd-4697-bd16-cf92a9aedcb2/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261201232500 +0000" stop="20261202010500 +0000">
+    <title lang="en">The Lady in the Van</title>
+    <desc lang="en">The true story of Miss Shepherd, who lived in a van in Alan Bennett's drive. Contains some strong language. [2015]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ec0e1309-b587-4716-8257-00f2cc05901e/cover"/>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201215800 +0000" stop="20261201222800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b7def9ec-25cf-40ef-ba05-8a575fe26390/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261202010500 +0000" stop="20261202014000 +0000">
+    <title lang="en">The Young Offenders</title>
+    <desc lang="en">4/6. Important lessons are learned about family connections on a road trip to buy a new fridge. Contains strong language.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/18e7fc88-7c90-46c9-8191-9df40da2c44e/cover"/>
+    <episode-num system="xmltv_ns">0.3.0</episode-num>
+    <episode-num system="onscreen">S1E4</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201222800 +0000" stop="20261201225800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cded1ef3-2b06-488d-a23b-96df5aa8931c/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261202014000 +0000" stop="20261202021000 +0000">
+    <title lang="en">The Young Offenders</title>
+    <desc lang="en">5/6. Comedy following the adventures of two best friends. The lads come up with an ill-advised plan to raise some money to help Mairead out. Contains strong language.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/63f34afd-7bac-4820-bd52-33c79d88a4d9/cover"/>
+    <episode-num system="xmltv_ns">0.4.0</episode-num>
+    <episode-num system="onscreen">S1E5</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201225800 +0000" stop="20261201232800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/41cad69e-beff-4fb2-9b1e-3d53dd0d9395/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261202021000 +0000" stop="20261202024500 +0000">
+    <title lang="en">The Young Offenders</title>
+    <desc lang="en">6/6. An accidental wild bus ride unexpectedly brings everyone closer together. Contains very strong language.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b1e22849-5bf4-4221-8bf6-471da439d605/cover"/>
+    <episode-num system="xmltv_ns">0.5.0</episode-num>
+    <episode-num system="onscreen">S1E6</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201232800 +0000" stop="20261201235800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2ca72c1a-71a1-4881-95fa-a792c383ec20/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261202024500 +0000" stop="20261202030000 +0000">
+    <title lang="en">The Doghouse</title>
+    <desc lang="en">Brothers Steve and Stu scramble to put on a last-minute birthday show for Steve's daughter. If they fail, Steve's in the doghouse and Stu might end up... dead. Contains some strong language.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/71469739-3984-4d60-920b-27e234fcf9aa/cover"/>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261201235800 +0000" stop="20261202002800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1ae930df-a266-4a80-8b65-efc97c65605b/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261202030000 +0000" stop="20261202033000 +0000">
+    <title lang="en">Gavin &amp; Stacey</title>
+    <desc lang="en">1/6. After being phone buddies for months, Gavin and Stacey finally arrange a rendezvous. Contains some strong language.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a1098e88-f658-4c54-b11a-091efbc978f4/cover"/>
+    <episode-num system="xmltv_ns">0.0.0</episode-num>
+    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261202002800 +0000" stop="20261202005800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/97254b0f-fd73-414d-97f4-5468d819daac/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261202033000 +0000" stop="20261202040000 +0000">
+    <title lang="en">Gavin &amp; Stacey</title>
+    <desc lang="en">2/6. After a huge misunderstanding on the phone, Stacey thinks Gavin has finished with her. Contains adult humour.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/37e1adf3-0796-4016-a78a-24addc813dcf/cover"/>
+    <episode-num system="xmltv_ns">0.1.0</episode-num>
+    <episode-num system="onscreen">S1E2</episode-num>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261202005800 +0000" stop="20261202012800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5065273c-d10a-4fa8-96fe-4cff08b0087f/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261202012800 +0000" stop="20261202015800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9db40e8b-8e95-46fd-90c6-18ec3fbbb37b/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261202015800 +0000" stop="20261202022800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8327d179-cd5b-4f10-a194-9a667111cd80/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261202022800 +0000" stop="20261202025800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8e1bd8e2-d510-4f16-93ec-6ec0fc1c5ede/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261202025800 +0000" stop="20261202032800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c47478bb-5414-4ba1-9d66-33d554efc060/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261202032800 +0000" stop="20261202035800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d2ae60a8-8b27-44ef-a7df-f10db962e83b/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261202035800 +0000" stop="20261202042800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7ab1a5e1-ffd9-4d07-b76e-933756828d17/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261202042800 +0000" stop="20261202045800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/34615884-eb30-489b-87f2-93b4e78b5e5b/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261202045800 +0000" stop="20261202052800 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0dc87a06-9090-4088-a5f9-2fdfc6ba6e01/cover"/>
-  </programme>
-  <programme channel="BBCThreeHD.uk" start="20261202052800 +0000" stop="20261202053000 +0000">
-    <title lang="en">This is BBC Three HD</title>
-    <desc lang="en">This is BBC Three HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/504b249d-bb3c-42f9-95de-e4eb757f45b1/cover"/>
+  <programme channel="BBCThreeHD.uk" start="20261202040000 +0000" stop="20261202053000 +0000">
+    <title lang="en">This is BBC Three</title>
+    <desc lang="en">Programmes start at 7.00pm.</desc>
   </programme>
   <programme channel="BBCThreeHD.uk" start="20261202053000 +0000" stop="20261202113000 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
@@ -20359,20 +20294,18 @@
   </programme>
   <programme channel="BBCTwoEngland.uk" start="20261130121500 +0000" stop="20261130130000 +0000">
     <title lang="en">Politics Live</title>
-    <desc lang="en">The big political issues of the day.</desc>
+    <desc lang="en">The chancellor is expected to advise households to consider fixing their energy bills ahead of the increase in the price cap in January.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dff07654-76f7-46fb-ac15-7f853a20ac6f/cover"/>
   </programme>
-  <programme channel="BBCTwoEngland.uk" start="20261130130000 +0000" stop="20261130171500 +0000">
+  <programme channel="BBCTwoEngland.uk" start="20261130130000 +0000" stop="20261130173000 +0000">
     <title lang="en">Snooker: UK Championship 2026</title>
     <desc lang="en">Live coverage from day 3 of the 2026 UK Snooker Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/201ece23-1530-4d29-aea0-6e07c510b9f4/cover"/>
   </programme>
-  <programme channel="BBCTwoEngland.uk" start="20261130171500 +0000" stop="20261130180000 +0000">
+  <programme channel="BBCTwoEngland.uk" start="20261130173000 +0000" stop="20261130180000 +0000">
     <title lang="en">Flog It!</title>
-    <desc lang="en">36/40. This edition comes from Dover Castle in Kent. Experts James Lewis and Catherine Southon discover a silver inkwell and a classical bust.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bd533265-af0f-4548-903f-223919cee09a/cover"/>
-    <episode-num system="xmltv_ns">16.35.0</episode-num>
-    <episode-num system="onscreen">S17E36</episode-num>
+    <desc lang="en">In the Cumbrian town of Barrow-in-Furness, Paul Martin is joined by experts David Barby and Anita Manning. Their finds include a surprising piece of Staffordshire pottery.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/637d6cc6-9c66-4797-a4f5-0355af10bf98/cover"/>
   </programme>
   <programme channel="BBCTwoEngland.uk" start="20261130180000 +0000" stop="20261130183000 +0000">
     <title lang="en">New: House of Games</title>
@@ -20734,20 +20667,18 @@
   </programme>
   <programme channel="BBCTwoHD.uk" start="20261130121500 +0000" stop="20261130130000 +0000">
     <title lang="en">Politics Live</title>
-    <desc lang="en">The big political issues of the day.</desc>
+    <desc lang="en">The chancellor is expected to advise households to consider fixing their energy bills ahead of the increase in the price cap in January.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dff07654-76f7-46fb-ac15-7f853a20ac6f/cover"/>
   </programme>
-  <programme channel="BBCTwoHD.uk" start="20261130130000 +0000" stop="20261130171500 +0000">
+  <programme channel="BBCTwoHD.uk" start="20261130130000 +0000" stop="20261130173000 +0000">
     <title lang="en">Snooker: UK Championship 2026</title>
     <desc lang="en">Live coverage from day 3 of the 2026 UK Snooker Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/201ece23-1530-4d29-aea0-6e07c510b9f4/cover"/>
   </programme>
-  <programme channel="BBCTwoHD.uk" start="20261130171500 +0000" stop="20261130180000 +0000">
+  <programme channel="BBCTwoHD.uk" start="20261130173000 +0000" stop="20261130180000 +0000">
     <title lang="en">Flog It!</title>
-    <desc lang="en">36/40. This edition comes from Dover Castle in Kent. Experts James Lewis and Catherine Southon discover a silver inkwell and a classical bust.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bd533265-af0f-4548-903f-223919cee09a/cover"/>
-    <episode-num system="xmltv_ns">16.35.0</episode-num>
-    <episode-num system="onscreen">S17E36</episode-num>
+    <desc lang="en">In the Cumbrian town of Barrow-in-Furness, Paul Martin is joined by experts David Barby and Anita Manning. Their finds include a surprising piece of Staffordshire pottery.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/637d6cc6-9c66-4797-a4f5-0355af10bf98/cover"/>
   </programme>
   <programme channel="BBCTwoHD.uk" start="20261130180000 +0000" stop="20261130183000 +0000">
     <title lang="en">New: House of Games</title>
@@ -21126,20 +21057,18 @@
   </programme>
   <programme channel="BBCTwoNorthernIreland.uk" start="20261130121500 +0000" stop="20261130130000 +0000">
     <title lang="en">Politics Live</title>
-    <desc lang="en">The big political issues of the day.</desc>
+    <desc lang="en">The chancellor is expected to advise households to consider fixing their energy bills ahead of the increase in the price cap in January.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dff07654-76f7-46fb-ac15-7f853a20ac6f/cover"/>
   </programme>
-  <programme channel="BBCTwoNorthernIreland.uk" start="20261130130000 +0000" stop="20261130171500 +0000">
+  <programme channel="BBCTwoNorthernIreland.uk" start="20261130130000 +0000" stop="20261130173000 +0000">
     <title lang="en">Snooker: UK Championship 2026</title>
     <desc lang="en">Live coverage from day 3 of the 2026 UK Snooker Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/201ece23-1530-4d29-aea0-6e07c510b9f4/cover"/>
   </programme>
-  <programme channel="BBCTwoNorthernIreland.uk" start="20261130171500 +0000" stop="20261130180000 +0000">
+  <programme channel="BBCTwoNorthernIreland.uk" start="20261130173000 +0000" stop="20261130180000 +0000">
     <title lang="en">Flog It!</title>
-    <desc lang="en">36/40. This edition comes from Dover Castle in Kent. Experts James Lewis and Catherine Southon discover a silver inkwell and a classical bust.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bd533265-af0f-4548-903f-223919cee09a/cover"/>
-    <episode-num system="xmltv_ns">16.35.0</episode-num>
-    <episode-num system="onscreen">S17E36</episode-num>
+    <desc lang="en">In the Cumbrian town of Barrow-in-Furness, Paul Martin is joined by experts David Barby and Anita Manning. Their finds include a surprising piece of Staffordshire pottery.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/637d6cc6-9c66-4797-a4f5-0355af10bf98/cover"/>
   </programme>
   <programme channel="BBCTwoNorthernIreland.uk" start="20261130180000 +0000" stop="20261130183000 +0000">
     <title lang="en">New: House of Games</title>
@@ -21449,7 +21378,7 @@
   </programme>
   <programme channel="BBCTwoNorthernIreland.uk" start="20261202230000 +0000" stop="20261203000000 +0000">
     <title lang="en">Spotlight</title>
-    <desc lang="en">Decades into Northern Ireland's peace process, dissident republican groups are attracting a new generation to their cause. Jennifer O'Leary investigates.</desc>
+    <desc lang="en">The New IRA tried to launch a bomb offensive in 2026 - Jennifer O'Leary investigates the attempted attacks and wider dissident republican efforts to appeal to a new generation.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/152053aa-c829-4bdc-8378-a6cf95c4ff93/cover"/>
   </programme>
   <programme channel="BBCTwoWales.uk" start="20261129223000 +0000" stop="20261129233000 +0000">
@@ -21515,20 +21444,18 @@
   </programme>
   <programme channel="BBCTwoWales.uk" start="20261130121500 +0000" stop="20261130130000 +0000">
     <title lang="en">Politics Live</title>
-    <desc lang="en">The big political issues of the day.</desc>
+    <desc lang="en">The chancellor is expected to advise households to consider fixing their energy bills ahead of the increase in the price cap in January.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dff07654-76f7-46fb-ac15-7f853a20ac6f/cover"/>
   </programme>
-  <programme channel="BBCTwoWales.uk" start="20261130130000 +0000" stop="20261130171500 +0000">
+  <programme channel="BBCTwoWales.uk" start="20261130130000 +0000" stop="20261130173000 +0000">
     <title lang="en">Snooker: UK Championship 2026</title>
     <desc lang="en">Live coverage from day 3 of the 2026 UK Snooker Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/201ece23-1530-4d29-aea0-6e07c510b9f4/cover"/>
   </programme>
-  <programme channel="BBCTwoWales.uk" start="20261130171500 +0000" stop="20261130180000 +0000">
+  <programme channel="BBCTwoWales.uk" start="20261130173000 +0000" stop="20261130180000 +0000">
     <title lang="en">Flog It!</title>
-    <desc lang="en">36/40. This edition comes from Dover Castle in Kent. Experts James Lewis and Catherine Southon discover a silver inkwell and a classical bust.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bd533265-af0f-4548-903f-223919cee09a/cover"/>
-    <episode-num system="xmltv_ns">16.35.0</episode-num>
-    <episode-num system="onscreen">S17E36</episode-num>
+    <desc lang="en">In the Cumbrian town of Barrow-in-Furness, Paul Martin is joined by experts David Barby and Anita Manning. Their finds include a surprising piece of Staffordshire pottery.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/637d6cc6-9c66-4797-a4f5-0355af10bf98/cover"/>
   </programme>
   <programme channel="BBCTwoWales.uk" start="20261130180000 +0000" stop="20261130183000 +0000">
     <title lang="en">New: House of Games</title>
@@ -22770,9 +22697,6 @@
     <desc lang="en">Live from Tokyo and Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/43cc6ef6-3127-4998-85a9-d752bcd3f8cf/cover"/>
   </programme>
-  <programme channel="CBBC.uk" start="20261129185800 +0000" stop="20261130005800 +0000">
-    <title lang="en">.programmes start at 7.00am</title>
-  </programme>
   <programme channel="CBBC.uk" start="20261130005800 +0000" stop="20261130052959 +0000">
     <title lang="en">.programmes start at 7.00am</title>
   </programme>
@@ -23793,9 +23717,6 @@
   </programme>
   <programme channel="CBBC.uk" start="20261202185800 +0000" stop="20261203005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-  <programme channel="CBeebies.uk" start="20261129185800 +0000" stop="20261130005800 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
   <programme channel="CBeebies.uk" start="20261130005800 +0000" stop="20261130052959 +0000">
     <title lang="en">..programmes start at 6.00am</title>
@@ -27107,26 +27028,54 @@
     <desc lang="en">This is Channel 5 +1</desc>
     <icon src="https://images.metadata.sky.com/pd-image/20e7b818-c62e-45d7-8201-dae777cf98a1/cover"/>
   </programme>
-  <programme channel="Channel5Plus1.uk" start="20261201061500 +0000" stop="20261201062500 +0000">
+  <programme channel="Channel5Plus1.uk" start="20261201061000 +0000" stop="20261201061500 +0000">
+    <title lang="en">**Visually Signed** Peppa Pig</title>
+    <desc lang="en">Peppa and family's holiday is coming to an end but there's still time to play with a boomerang and make friends with Mr Wallaby. (VS)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/f0fae6e8-4c2c-4e59-9886-070d07aa6c16/cover"/>
+    <episode-num system="xmltv_ns">4.15.0</episode-num>
+    <episode-num system="onscreen">S5E16</episode-num>
+  </programme>
+  <programme channel="Channel5Plus1.uk" start="20261201061500 +0000" stop="20261201062000 +0000">
+    <title lang="en">**Visually Signed** Peppa Pig</title>
+    <desc lang="en">Madame Gazelle and the playgroup are sharing their best nursery rhymes - from singing Little Bo Peep to marching along with The Grand Old Duke of York! (VS)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d9ef3b88-6c95-4578-bda5-ff2425bf7fdc/cover"/>
+    <episode-num system="xmltv_ns">4.16.0</episode-num>
+    <episode-num system="onscreen">S5E17</episode-num>
+  </programme>
+  <programme channel="Channel5Plus1.uk" start="20261201062000 +0000" stop="20261201062500 +0000">
+    <title lang="en">**Visually Signed** Peppa Pig</title>
+    <desc lang="en">Mummy and Daddy Pig take Peppa and George to Digger World where they build walls and knock them over again. They even help out Mr Bull when there's an obstacle in the road. (VS)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c9fae1ac-5b39-48e7-b4b6-707c18994e4a/cover"/>
+    <episode-num system="xmltv_ns">4.17.0</episode-num>
+    <episode-num system="onscreen">S5E18</episode-num>
+  </programme>
+  <programme channel="Channel5Plus1.uk" start="20261201062500 +0000" stop="20261201063000 +0000">
+    <title lang="en">**Visually Signed** Peppa Pig</title>
+    <desc lang="en">After Teddy rolls down hills and jumps in muddy puddles, Peppa takes Teddy to Miss Rabbit's Doll Hospital to get fixed up. Peppa soon realises she likes Teddy just the way she is. (VS)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6869dac0-18c5-4415-9ede-b9e3fd408e25/cover"/>
+    <episode-num system="xmltv_ns">4.18.0</episode-num>
+    <episode-num system="onscreen">S5E19</episode-num>
+  </programme>
+  <programme channel="Channel5Plus1.uk" start="20261201063000 +0000" stop="20261201063500 +0000">
+    <title lang="en">**Visually Signed** Peppa Pig</title>
+    <desc lang="en">On their second day in Australia, the Kangaroo family take the Peppa and family to the beach where they try surfing for the first time. (VS)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d9ef3b88-6c95-4578-bda5-ff2425bf7fdc/cover"/>
+    <episode-num system="xmltv_ns">4.16.0</episode-num>
+    <episode-num system="onscreen">S5E17</episode-num>
+  </programme>
+  <programme channel="Channel5Plus1.uk" start="20261201063500 +0000" stop="20261201064500 +0000">
     <title lang="en">**Visually Signed** Ben and Holly's Little Kingdom</title>
     <desc lang="en">The bath tap at the Little Castle is dripping, so the elf plumber is called. But with King and Queen Marigold coming round, there is not much time. (VS)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5b34cc8a-2946-4d68-a32e-67eb546291d1/cover"/>
     <episode-num system="xmltv_ns">1.21.0</episode-num>
     <episode-num system="onscreen">S2E22</episode-num>
   </programme>
-  <programme channel="Channel5Plus1.uk" start="20261201062500 +0000" stop="20261201063500 +0000">
+  <programme channel="Channel5Plus1.uk" start="20261201064500 +0000" stop="20261201070000 +0000">
     <title lang="en">**Visually Signed** Ben and Holly's Little Kingdom</title>
     <desc lang="en">When a spell goes wrong, Ben and Holly grow to human size! Now they are able to play with Lucy and her friends and want to stay big forever! (VS)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/89fb151c-3e2a-4175-9165-52625d2a06e6/cover"/>
     <episode-num system="xmltv_ns">1.22.0</episode-num>
     <episode-num system="onscreen">S2E23</episode-num>
-  </programme>
-  <programme channel="Channel5Plus1.uk" start="20261201063500 +0000" stop="20261201070000 +0000">
-    <title lang="en">**Visually Signed**The Wonderful..</title>
-    <desc lang="en">...World of Chocolate. A sweet selection from this mouthwatering documentary series. (VS)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1b8b849d-509c-4656-9943-4610aff9949d/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="Channel5Plus1.uk" start="20261201070000 +0000" stop="20261201070500 +0000">
     <title lang="en">Peppa Pig</title>
@@ -27327,10 +27276,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/e4b4b9ac-9a9c-4902-89e2-9a7821d4ca5f/cover"/>
   </programme>
   <programme channel="Channel5Plus1.uk" start="20261201210000 +0000" stop="20261201220000 +0000">
-    <title lang="en">New: A Very M&amp;S Christmas</title>
+    <title lang="en">A Very M&amp;S Christmas</title>
     <desc lang="en">A panel of discerning chefs and food writers enjoys an M&amp;S Christmas dinner, pitting the premium ranges against the standard versions. But does the pricier option really taste better?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c35c66ff-a438-39df-9ed9-0de600be68ba/cover"/>
-    <premiere/>
+    <icon src="https://images.metadata.sky.com/pd-image/5f8b287a-21b5-4768-92b9-0f1acffea17c/cover"/>
   </programme>
   <programme channel="Channel5Plus1.uk" start="20261201220000 +0000" stop="20261201230000 +0000">
     <title lang="en">Forensics: Crash Scene Investigators</title>
@@ -27396,24 +27344,48 @@
     <desc lang="en">This is Channel 5 +1</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0058aaf1-54f5-4371-9a8f-0356f710fe58/cover"/>
   </programme>
-  <programme channel="Channel5Plus1.uk" start="20261202061000 +0000" stop="20261202062500 +0000">
+  <programme channel="Channel5Plus1.uk" start="20261202061000 +0000" stop="20261202061500 +0000">
+    <title lang="en">**Visually Signed** Peppa Pig</title>
+    <desc lang="en">PC Panda brings his twin daughters Peggi and Pandora to the playgroup. Peppa discovers that they love puzzles and solving mysteries just like their dad. (VS)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/1e7052bc-3b01-422b-a284-5a95b4ceb617/cover"/>
+  </programme>
+  <programme channel="Channel5Plus1.uk" start="20261202061500 +0000" stop="20261202062000 +0000">
+    <title lang="en">**Visually Signed** Peppa Pig</title>
+    <desc lang="en">It's the Chinese New Year. Madame Gazelle tells the children all about it, then they make a dragon costume to parade up the hill to watch the fireworks. (VS)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ef41224c-324c-4a16-bac6-ec3fcea264c9/cover"/>
+  </programme>
+  <programme channel="Channel5Plus1.uk" start="20261202062000 +0000" stop="20261202062500 +0000">
+    <title lang="en">**Visually Signed** Peppa Pig</title>
+    <desc lang="en">Grandpa Pig and Grandpa Dog are showing Peppa and George their greenhouses full of lovely tomatoes and basil. FGranny Pig uses all the ingredients they've grown to make salad. (VS)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2dae7ee1-e743-4722-83b4-433cb92214a0/cover"/>
+    <episode-num system="xmltv_ns">4.25.0</episode-num>
+    <episode-num system="onscreen">S5E26</episode-num>
+  </programme>
+  <programme channel="Channel5Plus1.uk" start="20261202062500 +0000" stop="20261202063000 +0000">
+    <title lang="en">**Visually Signed** Peppa Pig</title>
+    <desc lang="en">On a day out with her family, Peppa is encouraged to find words to describe the different kinds of puddles they find. (VS)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/67711482-eb04-42fd-8d8c-f547c95e38d1/cover"/>
+  </programme>
+  <programme channel="Channel5Plus1.uk" start="20261202063000 +0000" stop="20261202063500 +0000">
+    <title lang="en">**Visually Signed** Peppa Pig</title>
+    <desc lang="en">Madame Gazelle gets the children to make masks. There are carrot masks, robot masks, and even pretty butterfly masks. The only thing missing is lots and lots of glitter! (VS)</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/1459fe42-1eca-4ba0-ba03-0edcdb6ee7a4/cover"/>
+    <episode-num system="xmltv_ns">4.27.0</episode-num>
+    <episode-num system="onscreen">S5E28</episode-num>
+  </programme>
+  <programme channel="Channel5Plus1.uk" start="20261202063500 +0000" stop="20261202065000 +0000">
     <title lang="en">**Visually Signed** Ben and Holly's Little Kingdom</title>
     <desc lang="en">When Granny Thistle comes to visit and gives Daisy and Poppy a powerful magic wand, the children escape from the castle and go bananas! (VS)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/38179f0d-2bee-49a3-b570-a3f7e8696779/cover"/>
     <episode-num system="xmltv_ns">1.23.0</episode-num>
     <episode-num system="onscreen">S2E24</episode-num>
   </programme>
-  <programme channel="Channel5Plus1.uk" start="20261202062500 +0000" stop="20261202063500 +0000">
+  <programme channel="Channel5Plus1.uk" start="20261202065000 +0000" stop="20261202070000 +0000">
     <title lang="en">**Visually Signed** Ben and Holly's Little Kingdom</title>
     <desc lang="en">Mr Elf is overworked so King Thistle orders him to go on holiday. While he is not too pleased, Mrs Elf and Ben are overjoyed at the news! (VS)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a4f4fa2f-8783-4925-b66c-74b2986db296/cover"/>
     <episode-num system="xmltv_ns">1.24.0</episode-num>
     <episode-num system="onscreen">S2E25</episode-num>
-  </programme>
-  <programme channel="Channel5Plus1.uk" start="20261202063500 +0000" stop="20261202070000 +0000">
-    <title lang="en">**Visually Signed**The Wonderful..</title>
-    <desc lang="en">...World of Chocolate. A sweet selection from this mouthwatering documentary series. (VS)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bdc9ca59-c7d5-4f68-bb05-475d55bbbd15/cover"/>
   </programme>
   <programme channel="Channel5Plus1.uk" start="20261202070000 +0000" stop="20261202070500 +0000">
     <title lang="en">Peppa Pig</title>
@@ -27579,9 +27551,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/05a60180-e276-4765-b52e-cd6ef07f1ac8/cover"/>
   </programme>
   <programme channel="Channel5Plus1.uk" start="20261202133000 +0000" stop="20261202143500 +0000">
-    <title lang="en">New: Cricket: Australia vs England 5th T20I</title>
-    <desc lang="en">England take on Australia in the final match of the limited-overs tour from the Manuka Oval in Canberra as Brook's World No.1 ranked side face a challenge down under.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/de0f10e1-dc78-4a10-8d4f-2eecb3755403/cover"/>
+    <title lang="en">New: Cricket: Australia vs 5th T20I</title>
+    <desc lang="en">Highlights. Highlights. England take on Australia in the final match of the tour, from the Manuka Oval in Canberra. England have an unassailable 3-1 lead in the T20I series.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/20b6f94c-da2f-47db-bff7-e349a479a76b/cover"/>
     <premiere/>
   </programme>
   <programme channel="Channel5Plus1.uk" start="20261202143500 +0000" stop="20261202161500 +0000">
@@ -27609,7 +27581,7 @@
   </programme>
   <programme channel="Channel5Plus1.uk" start="20261202200000 +0000" stop="20261202210000 +0000">
     <title lang="en">Cricket: Australia vs England 5th T20I</title>
-    <desc lang="en">Highlights. England take on Australia in the final match of the limited-overs tour from the Manuka Oval in Canberra as Brook's World No.1 ranked side face a challenge down under.</desc>
+    <desc lang="en">Highlights. Highlights. England take on Australia in the final match of the tour, from the Manuka Oval in Canberra. England have an unassailable 3-1 lead in the T20I series.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/de0f10e1-dc78-4a10-8d4f-2eecb3755403/cover"/>
   </programme>
   <programme channel="Channel5Plus1.uk" start="20261202210000 +0000" stop="20261202220000 +0000">
@@ -43583,15 +43555,15 @@
     <episode-num system="onscreen">S4E19</episode-num>
   </programme>
   <programme channel="ITV2.uk" start="20261130120500 +0000" stop="20261130133500 +0000">
-    <title lang="en">I'm a Celebrity... Get Me</title>
-    <desc lang="en">Out of Here! Celebrities enter the jungle to face Bushtucker Trials voted on by the public, but who will be crowned King or Queen of the Jungle?</desc>
+    <title lang="en">I'm a Celebrity... Get Me...</title>
+    <desc lang="en">...Out of Here! In tonight's Bushtucker Trial called 'Meal or No Meal', Ant and Dec reveal a special guest is set to join the action... enter Stephen Mulhern.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2a52a2b3-a643-4f4f-a04c-a9248fe8739f/cover"/>
     <episode-num system="xmltv_ns">25.13.0</episode-num>
     <episode-num system="onscreen">S26E14</episode-num>
   </programme>
   <programme channel="ITV2.uk" start="20261130133500 +0000" stop="20261130143500 +0000">
     <title lang="en">I'm a Celebrity... Unpacked</title>
-    <desc lang="en">This I'm A Celebrity... Get Me Out Of Here! companion show dissects and discusses everything happening in the camp while also bringing us all the latest news and exclusives.</desc>
+    <desc lang="en">Sam and Kemi are joined by Ant and Dec to get the latest exclusive gossip. Vicky Pattison and Stephen Mulhern also give their views on the activities in camp.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1e30ef48-9b3e-419b-a4a1-5820c521fee3/cover"/>
     <episode-num system="xmltv_ns">2.13.0</episode-num>
     <episode-num system="onscreen">S3E14</episode-num>
@@ -43633,8 +43605,8 @@
     <episode-num system="onscreen">S4E8</episode-num>
   </programme>
   <programme channel="ITV2.uk" start="20261130183000 +0000" stop="20261130200000 +0000">
-    <title lang="en">I'm a Celebrity... Get Me</title>
-    <desc lang="en">Out of Here! Celebrities enter the jungle to face Bushtucker Trials voted on by the public, but who will be crowned King or Queen of the Jungle?</desc>
+    <title lang="en">I'm a Celebrity... Get Me...</title>
+    <desc lang="en">...Out of Here! In tonight's Bushtucker Trial called 'Meal or No Meal', Ant and Dec reveal a special guest is set to join the action... enter Stephen Mulhern.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2a52a2b3-a643-4f4f-a04c-a9248fe8739f/cover"/>
     <episode-num system="xmltv_ns">25.13.0</episode-num>
     <episode-num system="onscreen">S26E14</episode-num>
@@ -43669,7 +43641,7 @@
   </programme>
   <programme channel="ITV2.uk" start="20261130223000 +0000" stop="20261130233500 +0000">
     <title lang="en">New: I'm a Celebrity... Unpacked</title>
-    <desc lang="en">This I'm A Celebrity... Get Me Out Of Here! companion show dissects and discusses everything happening in the camp while also bringing us all the latest news and exclusives.</desc>
+    <desc lang="en">Live from the jungle, Sam Thompson and Kemi Rodgers will be getting all the gossip from camp and dissect the jungle goings on with panellist Vicky Pattison.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b1029d5c-cdec-488b-8b37-4f95e7a1ce1b/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2.14.0</episode-num>
@@ -43779,7 +43751,7 @@
   </programme>
   <programme channel="ITV2.uk" start="20261201133500 +0000" stop="20261201143500 +0000">
     <title lang="en">I'm a Celebrity... Unpacked</title>
-    <desc lang="en">This I'm A Celebrity... Get Me Out Of Here! companion show dissects and discusses everything happening in the camp while also bringing us all the latest news and exclusives.</desc>
+    <desc lang="en">Live from the jungle, Sam Thompson and Kemi Rodgers will be getting all the gossip from camp and dissect the jungle goings on with panellist Vicky Pattison.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b1029d5c-cdec-488b-8b37-4f95e7a1ce1b/cover"/>
     <episode-num system="xmltv_ns">2.14.0</episode-num>
     <episode-num system="onscreen">S3E15</episode-num>
@@ -43858,7 +43830,7 @@
   </programme>
   <programme channel="ITV2.uk" start="20261201222000 +0000" stop="20261201232500 +0000">
     <title lang="en">New: I'm a Celebrity... Unpacked</title>
-    <desc lang="en">This I'm A Celebrity... Get Me Out Of Here! companion show dissects and discusses everything happening in the camp while also bringing us all the latest news and exclusives.</desc>
+    <desc lang="en">Sam and Kemi will be digging deep into the action from the last 24 hours. Vicky Pattison is on the panel and Kerry Katona joins the chat from the UK.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bac549f4-7957-4d1a-a182-26965db7ddb5/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2.15.0</episode-num>
@@ -43975,7 +43947,7 @@
   </programme>
   <programme channel="ITV2.uk" start="20261202132000 +0000" stop="20261202142500 +0000">
     <title lang="en">I'm a Celebrity... Unpacked</title>
-    <desc lang="en">This I'm A Celebrity... Get Me Out Of Here! companion show dissects and discusses everything happening in the camp while also bringing us all the latest news and exclusives.</desc>
+    <desc lang="en">Sam and Kemi will be digging deep into the action from the last 24 hours. Vicky Pattison is on the panel and Kerry Katona joins the chat from the UK.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bac549f4-7957-4d1a-a182-26965db7ddb5/cover"/>
     <episode-num system="xmltv_ns">2.15.0</episode-num>
     <episode-num system="onscreen">S3E16</episode-num>
@@ -44201,15 +44173,15 @@
     <episode-num system="onscreen">S4E19</episode-num>
   </programme>
   <programme channel="ITV2Plus1.uk" start="20261130130500 +0000" stop="20261130143500 +0000">
-    <title lang="en">I'm a Celebrity... Get Me</title>
-    <desc lang="en">Out of Here! Celebrities enter the jungle to face Bushtucker Trials voted on by the public, but who will be crowned King or Queen of the Jungle?</desc>
+    <title lang="en">I'm a Celebrity... Get Me...</title>
+    <desc lang="en">...Out of Here! In tonight's Bushtucker Trial called 'Meal or No Meal', Ant and Dec reveal a special guest is set to join the action... enter Stephen Mulhern.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2a52a2b3-a643-4f4f-a04c-a9248fe8739f/cover"/>
     <episode-num system="xmltv_ns">25.13.0</episode-num>
     <episode-num system="onscreen">S26E14</episode-num>
   </programme>
   <programme channel="ITV2Plus1.uk" start="20261130143500 +0000" stop="20261130153500 +0000">
     <title lang="en">I'm a Celebrity... Unpacked</title>
-    <desc lang="en">This I'm A Celebrity... Get Me Out Of Here! companion show dissects and discusses everything happening in the camp while also bringing us all the latest news and exclusives.</desc>
+    <desc lang="en">Sam and Kemi are joined by Ant and Dec to get the latest exclusive gossip. Vicky Pattison and Stephen Mulhern also give their views on the activities in camp.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1e30ef48-9b3e-419b-a4a1-5820c521fee3/cover"/>
     <episode-num system="xmltv_ns">2.13.0</episode-num>
     <episode-num system="onscreen">S3E14</episode-num>
@@ -44251,8 +44223,8 @@
     <episode-num system="onscreen">S4E8</episode-num>
   </programme>
   <programme channel="ITV2Plus1.uk" start="20261130193000 +0000" stop="20261130210000 +0000">
-    <title lang="en">I'm a Celebrity... Get Me</title>
-    <desc lang="en">Out of Here! Celebrities enter the jungle to face Bushtucker Trials voted on by the public, but who will be crowned King or Queen of the Jungle?</desc>
+    <title lang="en">I'm a Celebrity... Get Me...</title>
+    <desc lang="en">...Out of Here! In tonight's Bushtucker Trial called 'Meal or No Meal', Ant and Dec reveal a special guest is set to join the action... enter Stephen Mulhern.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2a52a2b3-a643-4f4f-a04c-a9248fe8739f/cover"/>
     <episode-num system="xmltv_ns">25.13.0</episode-num>
     <episode-num system="onscreen">S26E14</episode-num>
@@ -44287,7 +44259,7 @@
   </programme>
   <programme channel="ITV2Plus1.uk" start="20261130233000 +0000" stop="20261201003500 +0000">
     <title lang="en">New: I'm a Celebrity... Unpacked</title>
-    <desc lang="en">This I'm A Celebrity... Get Me Out Of Here! companion show dissects and discusses everything happening in the camp while also bringing us all the latest news and exclusives.</desc>
+    <desc lang="en">Live from the jungle, Sam Thompson and Kemi Rodgers will be getting all the gossip from camp and dissect the jungle goings on with panellist Vicky Pattison.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b1029d5c-cdec-488b-8b37-4f95e7a1ce1b/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2.14.0</episode-num>
@@ -44401,7 +44373,7 @@
   </programme>
   <programme channel="ITV2Plus1.uk" start="20261201143500 +0000" stop="20261201153500 +0000">
     <title lang="en">I'm a Celebrity... Unpacked</title>
-    <desc lang="en">This I'm A Celebrity... Get Me Out Of Here! companion show dissects and discusses everything happening in the camp while also bringing us all the latest news and exclusives.</desc>
+    <desc lang="en">Live from the jungle, Sam Thompson and Kemi Rodgers will be getting all the gossip from camp and dissect the jungle goings on with panellist Vicky Pattison.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b1029d5c-cdec-488b-8b37-4f95e7a1ce1b/cover"/>
     <episode-num system="xmltv_ns">2.14.0</episode-num>
     <episode-num system="onscreen">S3E15</episode-num>
@@ -44480,7 +44452,7 @@
   </programme>
   <programme channel="ITV2Plus1.uk" start="20261201232000 +0000" stop="20261202002500 +0000">
     <title lang="en">New: I'm a Celebrity... Unpacked</title>
-    <desc lang="en">This I'm A Celebrity... Get Me Out Of Here! companion show dissects and discusses everything happening in the camp while also bringing us all the latest news and exclusives.</desc>
+    <desc lang="en">Sam and Kemi will be digging deep into the action from the last 24 hours. Vicky Pattison is on the panel and Kerry Katona joins the chat from the UK.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bac549f4-7957-4d1a-a182-26965db7ddb5/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2.15.0</episode-num>
@@ -44601,7 +44573,7 @@
   </programme>
   <programme channel="ITV2Plus1.uk" start="20261202142000 +0000" stop="20261202152500 +0000">
     <title lang="en">I'm a Celebrity... Unpacked</title>
-    <desc lang="en">This I'm A Celebrity... Get Me Out Of Here! companion show dissects and discusses everything happening in the camp while also bringing us all the latest news and exclusives.</desc>
+    <desc lang="en">Sam and Kemi will be digging deep into the action from the last 24 hours. Vicky Pattison is on the panel and Kerry Katona joins the chat from the UK.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bac549f4-7957-4d1a-a182-26965db7ddb5/cover"/>
     <episode-num system="xmltv_ns">2.15.0</episode-num>
     <episode-num system="onscreen">S3E16</episode-num>
@@ -45591,11 +45563,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/40d2a7a5-d775-4d54-9b8c-d5536a5abfbc/cover"/>
     <episode-num system="xmltv_ns">4.0.0</episode-num>
     <episode-num system="onscreen">S5E1</episode-num>
-  </programme>
-  <programme channel="ITV4.uk" start="20261129190000 +0000" stop="20261129232000 +0000">
-    <title lang="en">Darts: Players Championship</title>
-    <desc lang="en">Action from the semi-finals, the World Youth Championship final, and the finals of the Players Championship as the winner is crowned at Butlin's Minehead.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/022b74c8-a1e1-4cf1-821a-ba4f4c587dc7/cover"/>
   </programme>
   <programme channel="ITV4.uk" start="20261129232000 +0000" stop="20261130005000 +0000">
     <title lang="en">English Football League Highlights</title>
