@@ -199,15 +199,26 @@
       "episode": 27
     },
     {
-      "title": "Sky Sports News",
-      "description": "Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.",
-      "start": 1798005600,
-      "stop": 1798009200,
-      "icon": "https://images.metadata.sky.com/pd-image/512e2815-a1ab-4d92-adb3-9149d85acaa5/cover",
+      "title": "Live NBA: Mavericks @ Warriors",
+      "description": "The Golden State Warriors face the Dallas Mavericks in the NBA. In his final game as a teenager, Cooper Flagg scored 48 points for the Mavericks to overcome the Chicago Bulls.",
+      "start": 1798005601,
+      "stop": 1798007401,
+      "icon": "https://images.metadata.sky.com/pd-image/5d1743e3-3761-40f7-bf82-db3727deef44/cover",
       "channel": "sky.main.uk",
       "premiere": false,
       "season": null,
-      "episode": 144
+      "episode": 27
+    },
+    {
+      "title": "Sky Sports News",
+      "description": "Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.",
+      "start": 1798007401,
+      "stop": 1798009200,
+      "icon": "https://images.metadata.sky.com/pd-image/ca7b5da5-6bd1-4c50-983d-58873a30759b/cover",
+      "channel": "sky.main.uk",
+      "premiere": false,
+      "season": null,
+      "episode": 0
     },
     {
       "title": "Sky Sports Breakfast",
@@ -585,17 +596,6 @@
     }
   ],
   "sky.premier.uk": [
-    {
-      "title": "Live MNF: Chelsea v Aston Villa",
-      "description": "Eleven Premier League games unbeaten, Unai Emery's Aston Villa pull up to Stamford Bridge for a pre-Christmas clash with Xabi Alonso's in-form Chelsea on Monday Night Football.",
-      "start": 1797877800,
-      "stop": 1797894000,
-      "icon": "https://images.metadata.sky.com/pd-image/3a6da52a-c992-463f-bb96-27c5447cab4d/cover",
-      "channel": "sky.premier.uk",
-      "premiere": false,
-      "season": null,
-      "episode": 0.0
-    },
     {
       "title": "PL 360: Rafael Benitez's Facts",
       "description": "Liverpool manager Rafael Benítez shook up the Premier League title race in 2009 with his 'facts' rant aimed at Manchester United manager Sir Alex Ferguson. Did he cost his side top spot?",
@@ -4089,17 +4089,6 @@
     }
   ],
   "sky.f1.uk": [
-    {
-      "title": "Live World Darts Championship",
-      "description": "Luke Humphries' bid for a second Sid Waddell Trophy continues, while two-time semi-finalist Nathan Aspinall meets Callan Rydz. Teenager Archie Self features, as does Martin Schindler.",
-      "start": 1797879600,
-      "stop": 1797894000,
-      "icon": "https://images.metadata.sky.com/pd-image/8f470562-4f72-4999-aea2-17bb30822f76/cover",
-      "channel": "sky.f1.uk",
-      "premiere": false,
-      "season": null,
-      "episode": 20.0
-    },
     {
       "title": "Darts Gold: Van Gerwen v Lewis",
       "description": "A look back at some classic darts action. Here, Michael 'Mighty Mike' van Gerwen faces 'Jackpot' Adrian Lewis in the quarter-finals of the 2013 PDC World Darts Championship.",
@@ -18962,7 +18951,7 @@
     },
     {
       "title": "The Bottom Line",
-      "description": "Ep.51 Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.",
+      "description": "Ep.51 Political scientist Vali Nasr argues that U.S. President Trump's policy of downplaying the conflict with Iran is not working.",
       "start": 1798007400,
       "stop": 1798009200,
       "icon": "https://images.metadata.sky.com/pd-image/9359305c-7c3a-4aeb-b7dd-57c8730a7898/cover",
@@ -18995,7 +18984,7 @@
     },
     {
       "title": "The Listening Post",
-      "description": "Ep.47 What is being reported by world media and how? Richard Gizbert guides you through the global news maze.",
+      "description": "Ep.47 Israel's new government tries to rehabilitate its image as violence against Palestinians continues. Plus, dismantling South Africa's \"white genocide\" narrative.",
       "start": 1798014600,
       "stop": 1798016400,
       "icon": "https://images.metadata.sky.com/pd-image/f150babe-c839-49ee-832b-c95f284bfccd/cover",
@@ -19094,10 +19083,10 @@
     },
     {
       "title": "Talk to Al Jazeera",
-      "description": "Ep.512 21122026: One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.",
+      "description": "Rory Stewart: Rory Stewart talks middle powers, the Middle East, and AI.",
       "start": 1798036200,
       "stop": 1798038000,
-      "icon": "https://images.metadata.sky.com/pd-image/b78c7d3d-c81a-4ec8-9bcc-49442bc75eb5/cover",
+      "icon": "https://images.metadata.sky.com/pd-image/460a6afd-d5bc-44b6-88c2-beda3c9de6f6/cover",
       "channel": "AlJazeeraEnglish.qa",
       "premiere": false,
       "season": null,
@@ -19182,7 +19171,7 @@
     },
     {
       "title": "The Listening Post",
-      "description": "Ep.47 What is being reported by world media and how? Richard Gizbert guides you through the global news maze.",
+      "description": "Ep.47 Israel's new government tries to rehabilitate its image as violence against Palestinians continues. Plus, dismantling South Africa's \"white genocide\" narrative.",
       "start": 1798054200,
       "stop": 1798056000,
       "icon": "https://images.metadata.sky.com/pd-image/f150babe-c839-49ee-832b-c95f284bfccd/cover",
@@ -19324,15 +19313,15 @@
       "episode": 0.0
     },
     {
-      "title": "UpFront",
-      "description": "Ep.25 Marc Lamont Hill speaks to Aatish Taseer about India's protests, voter suppression allegations and Modi's grip on power.",
+      "title": "Talk to Al Jazeera",
+      "description": "Giuseppe Cavo Dragone: NATO's Military chief says the alliance is investing in filling gaps as the U.S. scales down its commitments.",
       "start": 1798086600,
       "stop": 1798088400,
-      "icon": "https://images.metadata.sky.com/pd-image/567713de-6128-45e5-9234-5c2a15d58bd6/cover",
+      "icon": "https://images.metadata.sky.com/pd-image/520dc5db-304c-443b-9cf6-5a92b8835c5c/cover",
       "channel": "AlJazeeraEnglish.qa",
       "premiere": false,
-      "season": 2026.0,
-      "episode": 25.0
+      "season": null,
+      "episode": 0.0
     },
     {
       "title": "News Live",
@@ -21607,8 +21596,8 @@
       "episode": 0.0
     },
     {
-      "title": "Asia Specific",
-      "description": "Asia Specific brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best. Hosted in Singapore by Mariko Oi. [S] [HD]",
+      "title": "Asia Specific: Does Military...",
+      "description": "...Service Prepare Conscripts to Fight?. Does Taiwan's year-long military service help prepare its soldiers if China makes a move? [S] [HD]",
       "start": 1797997500,
       "stop": 1797998400,
       "icon": "https://images.metadata.sky.com/pd-image/c30b8076-97ee-42b6-9020-7be86266c930/cover",
@@ -21640,8 +21629,8 @@
       "episode": 0.0
     },
     {
-      "title": "Asia Specific",
-      "description": "Asia Specific brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best. Hosted in Singapore by Mariko Oi. [S] [HD]",
+      "title": "Asia Specific: Does Military...",
+      "description": "...Service Prepare Conscripts to Fight?. Does Taiwan's year-long military service help prepare its soldiers if China makes a move? [S] [HD]",
       "start": 1798001100,
       "stop": 1798002000,
       "icon": "https://images.metadata.sky.com/pd-image/c30b8076-97ee-42b6-9020-7be86266c930/cover",
@@ -23223,7 +23212,7 @@
       "channel": "BBCOneChannelIslands.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -24006,7 +23995,7 @@
       "channel": "BBCOneEast.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -24789,7 +24778,7 @@
       "channel": "BBCOneEastMidlands.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -25572,7 +25561,7 @@
       "channel": "BBCOneLondonHD.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -26355,7 +26344,7 @@
       "channel": "BBCOneNorthEastCumbria.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -27138,7 +27127,7 @@
       "channel": "BBCOneNorthWest.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -27921,7 +27910,7 @@
       "channel": "BBCOneNorthernIreland.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -28715,7 +28704,7 @@
       "channel": "BBCOneScotHD.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Reporting Scotland",
@@ -29509,7 +29498,7 @@
       "channel": "BBCOneSouth.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -30292,7 +30281,7 @@
       "channel": "BBCOneSouthEast.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -31075,7 +31064,7 @@
       "channel": "BBCOneSouthWest.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -31902,7 +31891,7 @@
       "channel": "BBCOneWalesHD.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "BBC Wales Today",
@@ -32696,7 +32685,7 @@
       "channel": "BBCOneWest.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -33479,7 +33468,7 @@
       "channel": "BBCOneWestMidlands.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -34262,7 +34251,7 @@
       "channel": "BBCOneYorksLincs.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -35045,7 +35034,7 @@
       "channel": "BBCOneYorkshire.uk",
       "premiere": false,
       "season": null,
-      "episode": 0.0
+      "episode": 192.0
     },
     {
       "title": "Despicable Me 4",
@@ -35214,17 +35203,6 @@
     }
   ],
   "BBCParliament.uk": [
-    {
-      "title": "BBC News",
-      "description": "BBC Parliament joins the BBC's rolling news channel. [S] [HD]",
-      "start": 1797876000,
-      "stop": 1797897600,
-      "icon": "https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover",
-      "channel": "BBCParliament.uk",
-      "premiere": false,
-      "season": null,
-      "episode": 0
-    },
     {
       "title": "BBC News",
       "description": "BBC Parliament joins the BBC's rolling news channel. [S] [HD]",
@@ -36069,7 +36047,7 @@
     },
     {
       "title": "The Catch Up",
-      "description": "A round-up of the day's news. [S] [HD]",
+      "description": "A round-up of the day's news with Lola Schroer. [S] [HD]",
       "start": 1797966000,
       "stop": 1797966300,
       "icon": "https://images.metadata.sky.com/pd-image/2c2942fa-305a-4262-8f9d-745b088f4f15/cover",
@@ -36682,7 +36660,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/6d4acf27-e706-4656-808d-3ecc374f14ea/cover",
       "channel": "BBCTwoEngland.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 2.0
     },
     {
@@ -36902,7 +36880,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/ef847635-593f-4236-9c86-788016a2e49f/cover",
       "channel": "BBCTwoEngland.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 3.0
     },
     {
@@ -37166,7 +37144,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/c326c500-0960-4b36-a43f-1036e6589e6c/cover",
       "channel": "BBCTwoEngland.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 4.0
     },
     {
@@ -37443,7 +37421,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/6d4acf27-e706-4656-808d-3ecc374f14ea/cover",
       "channel": "BBCTwoHD.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 2.0
     },
     {
@@ -37663,7 +37641,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/ef847635-593f-4236-9c86-788016a2e49f/cover",
       "channel": "BBCTwoHD.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 3.0
     },
     {
@@ -37927,7 +37905,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/c326c500-0960-4b36-a43f-1036e6589e6c/cover",
       "channel": "BBCTwoHD.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 4.0
     },
     {
@@ -38204,7 +38182,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/6d4acf27-e706-4656-808d-3ecc374f14ea/cover",
       "channel": "BBCTwoNorthernIreland.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 2.0
     },
     {
@@ -38446,7 +38424,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/ef847635-593f-4236-9c86-788016a2e49f/cover",
       "channel": "BBCTwoNorthernIreland.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 3.0
     },
     {
@@ -38710,7 +38688,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/c326c500-0960-4b36-a43f-1036e6589e6c/cover",
       "channel": "BBCTwoNorthernIreland.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 4.0
     },
     {
@@ -38987,7 +38965,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/6d4acf27-e706-4656-808d-3ecc374f14ea/cover",
       "channel": "BBCTwoWales.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 2.0
     },
     {
@@ -39207,7 +39185,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/ef847635-593f-4236-9c86-788016a2e49f/cover",
       "channel": "BBCTwoWales.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 3.0
     },
     {
@@ -39471,7 +39449,7 @@
       "icon": "https://images.metadata.sky.com/pd-image/c326c500-0960-4b36-a43f-1036e6589e6c/cover",
       "channel": "BBCTwoWales.uk",
       "premiere": false,
-      "season": 22.0,
+      "season": 2026.0,
       "episode": 4.0
     },
     {
@@ -40968,17 +40946,6 @@
     {
       "title": ".programmes start at 7.00am",
       "description": null,
-      "start": 1797879480,
-      "stop": 1797901080,
-      "icon": null,
-      "channel": "CBBC.uk",
-      "premiere": false,
-      "season": null,
-      "episode": null
-    },
-    {
-      "title": ".programmes start at 7.00am",
-      "description": null,
       "start": 1797901080,
       "stop": 1797917399,
       "icon": null,
@@ -42122,17 +42089,6 @@
     }
   ],
   "CBeebies.uk": [
-    {
-      "title": "..programmes start at 6.00am",
-      "description": null,
-      "start": 1797879480,
-      "stop": 1797901080,
-      "icon": null,
-      "channel": "CBeebies.uk",
-      "premiere": false,
-      "season": null,
-      "episode": null
-    },
     {
       "title": "..programmes start at 6.00am",
       "description": null,
@@ -44832,7 +44788,7 @@
     },
     {
       "title": "Channel 4 News",
-      "description": "Channel 4's flagship news programme. Including the weather.",
+      "description": "Police appeal for help to identify a seventh suspect after a sixth man is jailed for sexually assaulting Joanne Young, who was drugged by her ex-husband.",
       "start": 1797964200,
       "stop": 1797966000,
       "icon": "https://images.metadata.sky.com/pd-image/82dbea85-8ace-4b33-9efa-67758c7313a4/cover",
@@ -45235,7 +45191,7 @@
       "channel": "Channel4.uk",
       "premiere": true,
       "season": null,
-      "episode": 0.0
+      "episode": 22.0
     },
     {
       "title": "Celebrity Gogglebox",
@@ -45879,7 +45835,7 @@
     },
     {
       "title": "Channel 4 News",
-      "description": "Channel 4's flagship news programme. Including the weather.",
+      "description": "Police appeal for help to identify a seventh suspect after a sixth man is jailed for sexually assaulting Joanne Young, who was drugged by her ex-husband.",
       "start": 1797967800,
       "stop": 1797969600,
       "icon": "https://images.metadata.sky.com/pd-image/82dbea85-8ace-4b33-9efa-67758c7313a4/cover",
@@ -46282,7 +46238,7 @@
       "channel": "Channel4Plus1.uk",
       "premiere": true,
       "season": null,
-      "episode": 0.0
+      "episode": 22.0
     },
     {
       "title": "Celebrity Gogglebox",
@@ -60834,8 +60790,19 @@
       "title": "Marley & Me",
       "description": "(2008) True-life comedy-drama. Owen Wilson and Jennifer Aniston star as newly married journalists who welcome a truly unruly puppy into their lives. Also starring Alan Arkin.",
       "start": 1798032900,
-      "stop": 1798041600,
+      "stop": 1798041300,
       "icon": "https://images.metadata.sky.com/pd-image/2cbff3c6-fbb9-4d94-9352-63b3833086fd/cover",
+      "channel": "Film4.uk",
+      "premiere": false,
+      "season": null,
+      "episode": null
+    },
+    {
+      "title": "Wild Horse Nine Interview Special",
+      "description": "Writer/director Martin McDonagh and cast discuss the Film4-produced political comedy thriller Wild Horse Nine.",
+      "start": 1798041300,
+      "stop": 1798041600,
+      "icon": "https://images.metadata.sky.com/pd-image/8bc785c9-c405-4931-8e14-dd9cce2ad1e1/cover",
       "channel": "Film4.uk",
       "premiere": false,
       "season": null,
@@ -61155,8 +61122,19 @@
       "title": "Marley & Me",
       "description": "(2008) True-life comedy-drama. Owen Wilson and Jennifer Aniston star as newly married journalists who welcome a truly unruly puppy into their lives. Also starring Alan Arkin.",
       "start": 1798036500,
-      "stop": 1798045200,
+      "stop": 1798044900,
       "icon": "https://images.metadata.sky.com/pd-image/2cbff3c6-fbb9-4d94-9352-63b3833086fd/cover",
+      "channel": "Film4Plus1.uk",
+      "premiere": false,
+      "season": null,
+      "episode": null
+    },
+    {
+      "title": "Wild Horse Nine Interview Special",
+      "description": "Writer/director Martin McDonagh and cast discuss the Film4-produced political comedy thriller Wild Horse Nine.",
+      "start": 1798044900,
+      "stop": 1798045200,
+      "icon": "https://images.metadata.sky.com/pd-image/8bc785c9-c405-4931-8e14-dd9cce2ad1e1/cover",
       "channel": "Film4Plus1.uk",
       "premiere": false,
       "season": null,
@@ -77711,26 +77689,15 @@
       "episode": 3.0
     },
     {
-      "title": "This is ITV4+1",
-      "description": "This is ITV4+1",
+      "title": "Unwind with ITV",
+      "description": "Your daily escape designed to calm the mind and encourage relaxation and reflection.",
       "start": 1797920100,
-      "stop": 1797921900,
-      "icon": "https://images.metadata.sky.com/pd-image/0efbdee0-11ef-488f-8d27-827b802447f8/cover",
-      "channel": "ITV4Plus1.uk",
-      "premiere": false,
-      "season": null,
-      "episode": null
-    },
-    {
-      "title": "This is ITV4+1",
-      "description": "This is ITV4+1",
-      "start": 1797921900,
       "stop": 1797922800,
-      "icon": "https://images.metadata.sky.com/pd-image/bdbc5bf0-cc27-48a8-b2ab-3dd8629d4e68/cover",
+      "icon": "https://images.metadata.sky.com/pd-image/184df1a7-be30-4c4e-b04a-baae3523e25e/cover",
       "channel": "ITV4Plus1.uk",
       "premiere": false,
-      "season": null,
-      "episode": null
+      "season": 5.0,
+      "episode": 295.0
     },
     {
       "title": "Auto Mundial",
