@@ -684,11 +684,6 @@
     <desc lang="en">Great Britain's United Cup campaign starts out in Sydney, where Emma Raducanu goes up against France's Diane Parry before Wimbledon star Arthur Fery encounters Arthur Fils.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1a67aca1-0634-41e4-849e-9b5c07583bdc/cover"/>
   </programme>
-  <programme channel="sky.premier.uk" start="20261229190000 +0000" stop="20261229230000 +0000">
-    <title lang="en">Live PL: Everton v Manchester City</title>
-    <desc lang="en">Seven top-flight games without victory, struggling Everton host Manchester City at the Hill Dickinson Stadium. City returned to second place on Boxing Day with a win at Newcastle.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5c9201b3-7e37-489b-8b22-589c88edfda1/cover"/>
-  </programme>
   <programme channel="sky.premier.uk" start="20261229230000 +0000" stop="20261229233000 +0000">
     <title lang="en">PL: Spurs v Brighton Highlights</title>
     <desc lang="en">Third-placed Brighton travel to face Tottenham. Both teams picked up Boxing Day wins, with Spurs beating Bournemouth here and the Seagulls putting four past Fulham. (29.12)</desc>
@@ -2307,11 +2302,6 @@
     <title lang="en">Live United Cup Tennis: FRA v GBR</title>
     <desc lang="en">Great Britain's United Cup campaign starts out in Sydney, where Emma Raducanu goes up against France's Diane Parry before Wimbledon star Arthur Fery encounters Arthur Fils.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1a67aca1-0634-41e4-849e-9b5c07583bdc/cover"/>
-  </programme>
-  <programme channel="sky.f1.uk" start="20261229190000 +0000" stop="20261229230000 +0000">
-    <title lang="en">Live World Darts Championship</title>
-    <desc lang="en">With reigning champion Luke Littler set to face Norwegian number one Cor Dekker in round four, history maker Beau Greaves meets former winner Rob Cross. MVG brings round three to a close.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1a18b53b-94ed-4941-b873-742f75359d86/cover"/>
   </programme>
   <programme channel="sky.f1.uk" start="20261229230000 +0000" stop="20261229231500 +0000">
     <title lang="en">Darts Gold: Priestley v Wilson</title>
@@ -4908,14 +4898,14 @@
     <episode-num system="xmltv_ns">0.12.0</episode-num>
     <episode-num system="onscreen">S1E13</episode-num>
   </programme>
-  <programme channel="tnt2" start="20270101054500 +0000" stop="20270101060000 +0000">
+  <programme channel="tnt2" start="20270101054500 +0000" stop="20270101055500 +0000">
     <title lang="en">Premier League Reload</title>
     <desc lang="en">A look back at matchday 18 as the Premier League's festive schedule continues, with Aston Villa v Liverpool and Everton v Man City among the midweek fixtures.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/995c35da-36bf-40f8-9eec-558da1c50355/cover"/>
     <episode-num system="xmltv_ns">25.17.0</episode-num>
     <episode-num system="onscreen">S26E18</episode-num>
   </programme>
-  <programme channel="tnt2" start="20270101060000 +0000" stop="20270101080000 +0000">
+  <programme channel="tnt2" start="20270101055500 +0000" stop="20270101080000 +0000">
     <title lang="en">Live: Newcastle W v Wellington W</title>
     <desc lang="en">Stephen Hoyle's Newcastle Jets host Bev Priestman's Wellington Phoenix at Maitland Sportsground, looking to avenge a 5-1 defeat in the sides' last meeting.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7d090eb1-c2b0-4a93-b8fe-364a52ecf87e/cover"/>
@@ -5849,9 +5839,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/6166d623-d8ae-4580-bb5c-7572ec9bb48b/cover"/>
   </programme>
   <programme channel="tnt4" start="20261231210000 +0000" stop="20261231220000 +0000">
-    <title lang="en">ESC - Champions League</title>
-    <desc lang="en">Highlights and review of the 2026 European Shooting Confederation Champions League in Malta.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bd7bdff0-5e11-464b-9233-53ff15c59a6c/cover"/>
+    <title lang="en">ESC Shooting - Champions League</title>
+    <desc lang="en">A look back at the European Shooting Confederation Champions League in Malta, as the continent's top air rifle, air pistol, trap and skeet shooters chase team titles.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/1c7b0938-2bd6-4054-beaf-ac5f9cebfef3/cover"/>
   </programme>
   <programme channel="tnt4" start="20261231220000 +0000" stop="20270101003000 +0000">
     <title lang="en">MLB World Series - Game 4</title>
@@ -9973,7 +9963,7 @@
   </programme>
   <programme channel="AlJazeeraEnglish.qa" start="20270101193000 +0000" stop="20270101200000 +0000">
     <title lang="en">Counting the Cost</title>
-    <desc lang="en">Ep.70 Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc lang="en">Ep.70 What's next for the global economy in 2027?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/830b2a41-9711-4b71-b19b-4bfd15fcf0ff/cover"/>
   </programme>
   <programme channel="AlJazeeraEnglish.qa" start="20270101200000 +0000" stop="20270101210000 +0000">
@@ -17876,25 +17866,20 @@
     <desc lang="en">Global titans U2 perform at the Tate Modern in London for a truly unique live collaboration of music and art.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fc2f263f-a04b-4a3a-84d2-136e1a796083/cover"/>
   </programme>
-  <programme channel="BBCParliament.uk" start="20261229180000 +0000" stop="20261230000000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
-  </programme>
   <programme channel="BBCParliament.uk" start="20261230000000 +0000" stop="20261230060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/17791eff-63b9-45e0-8ec6-47ecec149270/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261230060000 +0000" stop="20261230120000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/447f1d5d-0859-44db-abd9-2801925031dc/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261230120000 +0000" stop="20261230180000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/2862593b-875c-4e16-8190-b93308556186/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261230180000 +0000" stop="20261231000000 +0000">
     <title lang="en">BBC News</title>
@@ -17940,11 +17925,6 @@
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04ef1122-34ec-46ac-ab3b-0b68a81d013d/cover"/>
-  </programme>
-  <programme channel="BBCRedButton1.uk" start="20261229180000 +0000" stop="20261230000000 +0000">
-    <title lang="en">Winterwatch: Winter Celebrations</title>
-    <desc lang="en">Enjoy the very best of the season in a natural escape that lets nature do the talking.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0b2bdc56-92af-44cf-be3a-4ebcec300c41/cover"/>
   </programme>
   <programme channel="BBCRedButton1.uk" start="20261230000000 +0000" stop="20261230060000 +0000">
     <title lang="en">Winterwatch: Winter Celebrations</title>
@@ -21178,9 +21158,6 @@
     <desc lang="en">A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7d987b9c-8920-4530-84bd-723259b78030/cover"/>
   </programme>
-  <programme channel="CBBC.uk" start="20261229185800 +0000" stop="20261230005800 +0000">
-    <title lang="en">.programmes start at 7.00am</title>
-  </programme>
   <programme channel="CBBC.uk" start="20261230005800 +0000" stop="20261230052959 +0000">
     <title lang="en">.programmes start at 7.00am</title>
   </programme>
@@ -22153,9 +22130,6 @@
   </programme>
   <programme channel="CBBC.uk" start="20270101185800 +0000" stop="20270102005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-  <programme channel="CBeebies.uk" start="20261229185800 +0000" stop="20261230005800 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
   <programme channel="CBeebies.uk" start="20261230005800 +0000" stop="20261230052959 +0000">
     <title lang="en">..programmes start at 6.00am</title>
@@ -24732,7 +24706,7 @@
   <programme channel="Channel5Plus1.uk" start="20261230114000 +0000" stop="20261230132000 +0000">
     <title lang="en">Oliver Twist</title>
     <desc lang="en">An adaptation of the classic Dickens tale, where an orphan meets a pickpocket on the streets of London. From there, he joins a household of boys who are trained to steal for their master. (2005)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5989dada-7b40-43e6-8909-a7aafc2f4af7/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/07dc0a23-77fe-49ad-b020-76493c0fdb8b/cover"/>
   </programme>
   <programme channel="Channel5Plus1.uk" start="20261230132000 +0000" stop="20261230133000 +0000">
     <title lang="en">5 News at Lunchtime</title>
@@ -45336,7 +45310,7 @@
   <programme channel="UAndW.uk" start="20261231010000 +0000" stop="20261231020000 +0000">
     <title lang="en">DIY SOS: 2013 Children in Need Special</title>
     <desc lang="en">Nick Knowles and his trusty team convert a dilapidated bus stop shelter into a state-of-the-art, eco-friendly surf centre for Surfability UK, the UK's first fully-inclusive surf school.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0ef9b06a-e767-48f2-999b-326025b145af/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8da26034-9b79-4618-8ed3-6fa6e1632dfb/cover"/>
   </programme>
   <programme channel="UAndW.uk" start="20261231020000 +0000" stop="20261231030000 +0000">
     <title lang="en">Katie Piper's Jailhouse Mums</title>
@@ -45857,7 +45831,7 @@
   <programme channel="UAndWPlus1.uk" start="20261231020000 +0000" stop="20261231030000 +0000">
     <title lang="en">DIY SOS: 2013 Children in Need Special</title>
     <desc lang="en">Nick Knowles and his trusty team convert a dilapidated bus stop shelter into a state-of-the-art, eco-friendly surf centre for Surfability UK, the UK's first fully-inclusive surf school.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d14ab52f-3501-4ab7-a557-0c2ecbd702b8/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8da26034-9b79-4618-8ed3-6fa6e1632dfb/cover"/>
   </programme>
   <programme channel="UAndWPlus1.uk" start="20261231030000 +0000" stop="20261231040000 +0000">
     <title lang="en">Katie Piper's Jailhouse Mums</title>
