@@ -605,10 +605,15 @@
     <desc lang="en">Holger Rune and Clara Tauson represent Denmark in singles action against Italians Flavio Cobolli and Elisabetta Cocciaretto before the two nations collide in mixed-doubles competition.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/13ce2111-e53a-41dd-bde8-139aee8d2243/cover"/>
   </programme>
-  <programme channel="sky.main.uk" start="20270102063000 +0000" stop="20270102113000 +0000">
+  <programme channel="sky.main.uk" start="20270102063000 +0000" stop="20270102083000 +0000">
     <title lang="en">Live United Cup Tennis: CZE v GRE</title>
     <desc lang="en">Wimbledon champion Linda Noskova makes her United Cup debut for Czechia, facing Greek star Maria Sakkari, while Jiri Lehecka battles Stefanos Tsitsipas ahead of the mixed doubles clash.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fa9377fa-bd1d-4598-b3c2-51f11be8ed49/cover"/>
+  </programme>
+  <programme channel="sky.main.uk" start="20270102083000 +0000" stop="20270102113000 +0000">
+    <title lang="en">Live United Cup Tennis: USA v KAZ</title>
+    <desc lang="en">With Ben Shelton set to debut at the United Cup for Team USA against Kazakhstan's Alexander Shevchenko, Coco Gauff leads the way by facing Yulia Putintseva.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ae616d75-c880-4f00-90a9-5c107f080144/cover"/>
   </programme>
   <programme channel="sky.main.uk" start="20270102113000 +0000" stop="20270102150000 +0000">
     <title lang="en">Live SPFL: Dundee v Dundee Utd</title>
@@ -634,11 +639,6 @@
     <title lang="en">Live NFL Commanders @ Jaguars</title>
     <desc lang="en">Needing two wins in their last two to boost their chances of reaching the playoffs, the Washington Commanders go to AFC South champions Jacksonville during week 17 of the 2026 NFL season.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ae998604-d0fa-42c2-9549-9acbf3a6a056/cover"/>
-  </programme>
-  <programme channel="sky.premier.uk" start="20261230180000 +0000" stop="20261230231500 +0000">
-    <title lang="en">Live PL: Aston Villa v Liverpool</title>
-    <desc lang="en">Liverpool come next for an Aston Villa side unbeaten in their last 13 Premier League games. The Reds were left frustrated on Boxing Day, dropping points away to Hull City.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/527f6126-e515-4054-abea-d4d534e4b212/cover"/>
   </programme>
   <programme channel="sky.premier.uk" start="20261230231500 +0000" stop="20261230234500 +0000">
     <title lang="en">Premier League Stories</title>
@@ -864,17 +864,20 @@
     <episode-num system="xmltv_ns">2024.281.0</episode-num>
     <episode-num system="onscreen">S2025E282</episode-num>
   </programme>
-  <programme channel="sky.premier.uk" start="20261231170000 +0000" stop="20261231180000 +0000">
+  <programme channel="sky.premier.uk" start="20261231170000 +0000" stop="20261231180001 +0000">
     <title lang="en">Sunday Supplement Xmas Special</title>
     <desc lang="en">Countdown of the top 10 sports stories of the year chosen by our expert panel: David Ornstein, Martin Samuel, Jonathan Liew and Jacqui Oatley.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8747b7c9-fcc0-4aa9-af5a-d870d1c25919/cover"/>
     <episode-num system="xmltv_ns">2025.41.0</episode-num>
     <episode-num system="onscreen">S2026E42</episode-num>
   </programme>
-  <programme channel="sky.premier.uk" start="20261231180000 +0000" stop="20261231190000 +0000">
-    <title lang="en">Live: Ref Watch</title>
-    <desc lang="en">The Sky Sports team analyse some of the big refereeing decisions from the weekend's games. Did the officials get it right?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/72e70e90-7185-4a19-bce3-4e52c7cc7399/cover"/>
+  <programme channel="sky.premier.uk" start="20261231180001 +0000" stop="20261231183001 +0000">
+    <title lang="en">PL: C. Palace v Bournemouth Hlts</title>
+    <desc lang="en">Picking up valuable points in four of their last five, Palace's bid to escape the drop zone continues with the visit of Marco Rose's out-of-form Bournemouth to Selhurst Park. (30.12)</desc>
+  </programme>
+  <programme channel="sky.premier.uk" start="20261231183001 +0000" stop="20261231190000 +0000">
+    <title lang="en">PL: Coventry v Brentford Hlts</title>
+    <desc lang="en">Held by Ipswich on Boxing Day, Keith Andrews' Brentford remain on the road for another trip to one of the Premier League's promoted sides - Frank Lampard's Coventry. (30.12)</desc>
   </programme>
   <programme channel="sky.premier.uk" start="20261231190000 +0000" stop="20261231200000 +0000">
     <title lang="en">Premier League Review</title>
@@ -2178,7 +2181,7 @@
     <desc lang="en">Wimbledon champion Linda Noskova makes her United Cup debut for Czechia, facing Greek star Maria Sakkari, while Jiri Lehecka battles Stefanos Tsitsipas ahead of the mixed doubles clash.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fa9377fa-bd1d-4598-b3c2-51f11be8ed49/cover"/>
   </programme>
-  <programme channel="sky.tennis.uk" start="20270102120000 +0000" stop="20270102153000 +0000">
+  <programme channel="sky.tennis.uk" start="20270102083000 +0000" stop="20270102120000 +0000">
     <title lang="en">Live United Cup Tennis: USA v KAZ</title>
     <desc lang="en">With Ben Shelton set to debut at the United Cup for Team USA against Kazakhstan's Alexander Shevchenko, Coco Gauff leads the way by facing Yulia Putintseva.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ae616d75-c880-4f00-90a9-5c107f080144/cover"/>
@@ -2222,11 +2225,6 @@
     <title lang="en">Live United Cup Tennis: BEL v ARG</title>
     <desc lang="en">Alexander Blockx and Tomás Martín Etcheverry get this group-stage tie between Belgium and Argentina underway. Elise Mertens and Solana Sierra follow ahead of the mixed doubles play.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/24bbd435-bce7-456d-8240-b80e361e1015/cover"/>
-  </programme>
-  <programme channel="sky.f1.uk" start="20261230190000 +0000" stop="20261230230000 +0000">
-    <title lang="en">Live World Darts Championship</title>
-    <desc lang="en">With former champion Luke Humphries set to continue his title challenge against Jermaine Wattimena, Ross Smith and Stephen Bunting open the evening's play. Ryan Joyce plays Dave Chisnall.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b24d88c6-94c7-4bc0-90cc-31143af0922b/cover"/>
   </programme>
   <programme channel="sky.f1.uk" start="20261230230000 +0000" stop="20261230231500 +0000">
     <title lang="en">Darts Gold: Anderson v Baxter</title>
@@ -2624,13 +2622,6 @@
     <title lang="en">WDC Finals 96/97</title>
     <desc lang="en">A chance to relive some classic darts matches. Here are the 1997 World Darts Championship finals at Circus Tavern.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/44b04ece-4999-4141-a98b-1676132f3f6d/cover"/>
-  </programme>
-  <programme channel="sky.news.uk" start="20261230190000 +0000" stop="20261230230000 +0000">
-    <title lang="en">WHOOP Soccer Special</title>
-    <desc lang="en">Stay up to speed with the evening's football up and down the country as goals go in and updates arrive in the studio from around the grounds.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8d02b793-9364-4ae9-837e-03e2008985fc/cover"/>
-    <episode-num system="xmltv_ns">2025.23.0</episode-num>
-    <episode-num system="onscreen">S2026E24</episode-num>
   </programme>
   <programme channel="sky.news.uk" start="20261230230000 +0000" stop="20261231000000 +0000">
     <title lang="en">Sky Sports News</title>
@@ -3565,11 +3556,6 @@
     <desc lang="en">It's lights out for the season-ending Abu Dhabi Grand Prix. Red Bull's Isack Hadjar starts on pole for the first time in his F1 career, with world champion Kimi Antonelli in second. (06.12)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/25e70d8c-7f62-4830-8124-32dcaa7aad2b/cover"/>
   </programme>
-  <programme channel="sky.cricket.uk" start="20261230190000 +0000" stop="20261230231501 +0000">
-    <title lang="en">Live PL: Ipswich Town v Chelsea</title>
-    <desc lang="en">Chelsea remain on the road in the Premier League as Xabi Alonso's side target back-to-back wins in a meeting with Ipswich at Portman Road.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8d0763b9-dbac-408b-b2f8-af9de903a449/cover"/>
-  </programme>
   <programme channel="sky.cricket.uk" start="20261230231501 +0000" stop="20261230233001 +0000">
     <title lang="en">2nd Test Day 4: SA v ENG Hlts</title>
     <desc lang="en">Day four of the second Test in a three-match series between South Africa and England in Centurion. Nine down with a lead of 385, South Africa are in the driving seat. (29.12)</desc>
@@ -4375,13 +4361,6 @@
     <episode-num system="xmltv_ns">26.0.0</episode-num>
     <episode-num system="onscreen">S27E1</episode-num>
   </programme>
-  <programme channel="tnt2" start="20261230203000 +0000" stop="20261230230000 +0000">
-    <title lang="en">MLB World Series - Game 3</title>
-    <desc lang="en">Action from game three of the MLB World Series as Tampa Bay Rays host Milwaukee Brewers at Tropicana Field. Can the Rays avoid falling 3-0 down in the series?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f8d1a9bc-fbe1-4360-8770-4b87ba656573/cover"/>
-    <episode-num system="xmltv_ns">2025.224.0</episode-num>
-    <episode-num system="onscreen">S2026E225</episode-num>
-  </programme>
   <programme channel="tnt2" start="20261230230000 +0000" stop="20261231013000 +0000">
     <title lang="en">MLB World Series - Game 4</title>
     <desc lang="en">World Series action from Tropicana Field as the Tampa Bay Rays take on the Milwaukee Brewers in Game 4 as the fight for the commissioner's trophy intensifies in Florida.</desc>
@@ -5105,42 +5084,55 @@
     <desc lang="en">The Ultimate Pool 36Vegas Pairs Cup concludes for 2026 - which one of the final four will be crowned champion?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0186c964-1943-4239-a83d-2b0fe1e34df0/cover"/>
   </programme>
-  <programme channel="tnt3" start="20270101060000 +0000" stop="20270101080000 +0000">
-    <title lang="en">Australia v NZ - 3rd Test Review</title>
-    <desc lang="en">A look back at the Boxing Day Test between Australia and New Zealand at the MCG, the third match of the first four-Test Trans-Tasman Trophy series.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1025309d-ec80-4915-bf38-89b023d2ee83/cover"/>
-  </programme>
-  <programme channel="tnt3" start="20270101080000 +0000" stop="20270101091500 +0000">
-    <title lang="en">Women's Cycling - Season Review</title>
-    <desc lang="en">We revisit some of the most exciting women's cycling races of the season, including Binche Chimay Binche, the Grand Prix of Wallonia, and the Eneco Tour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/18607e16-411d-46e4-aaf7-d68958e55e29/cover"/>
-  </programme>
-  <programme channel="tnt3" start="20270101091500 +0000" stop="20270101104500 +0000">
+  <programme channel="tnt3" start="20270101060000 +0000" stop="20270101073000 +0000">
     <title lang="en">Men's Cycling - Season Review</title>
     <desc lang="en">Highlights from some of the most exciting men's cycling races of the season, including the Tour of Portugal and the Tour of Abruzzo.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/271e5afc-e4b2-4665-80ca-755d3bfc3296/cover"/>
   </programme>
-  <programme channel="tnt3" start="20270101104500 +0000" stop="20270101114500 +0000">
+  <programme channel="tnt3" start="20270101073000 +0000" stop="20270101083000 +0000">
     <title lang="en">Live: Cross Country Skiing WC</title>
     <desc lang="en">New Year's Day action from the Stade des Tuffes as the Tour de Ski opens in Les Rousses with qualifying for the men's and women's 1.3km classic sprint.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9d6a761a-be8f-4df9-b418-f82fdf2d4b97/cover"/>
   </programme>
-  <programme channel="tnt3" start="20270101114500 +0000" stop="20270101120000 +0000">
+  <programme channel="tnt3" start="20270101083000 +0000" stop="20270101084500 +0000">
     <title lang="en">TNT Sports Reload</title>
     <desc lang="en">The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/953023f1-97f1-4b9a-94ff-b450c81698cb/cover"/>
-    <episode-num system="xmltv_ns">25.51.0</episode-num>
-    <episode-num system="onscreen">S26E52</episode-num>
+    <icon src="https://images.metadata.sky.com/pd-image/fec4ea20-c595-4bc9-b75e-8773859f337a/cover"/>
   </programme>
-  <programme channel="tnt3" start="20270101120000 +0000" stop="20270101130000 +0000">
+  <programme channel="tnt3" start="20270101084500 +0000" stop="20270101104500 +0000">
+    <title lang="en">Live: Cross Country Skiing WC</title>
+    <desc lang="en">New Year's Day action from the Jura Mountains as the 21st Tour de Ski gets under way with the men's and women's classic sprint finals at Les Rousses.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d38477ff-8494-4276-bdc6-ac4ef65b5638/cover"/>
+  </programme>
+  <programme channel="tnt3" start="20270101104500 +0000" stop="20270101110000 +0000">
+    <title lang="en">The Monuments</title>
+    <desc lang="en">We look at the legacy and the distinctive challenge of Italy's Cortina d'Ampezzo, as well as Kitzbuhel, the crown jewel of alpine skiing.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9cbfd9d3-6561-4773-8a17-166d6bcf9fed/cover"/>
+  </programme>
+  <programme channel="tnt3" start="20270101110000 +0000" stop="20270101120000 +0000">
     <title lang="en">Milano Cortina 2026: Hall of Fame</title>
     <desc lang="en">We look back at some of the outstanding athletes and achievements at the 2026 Winter Olympic Games in Italy.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7f808ebd-280a-487c-a0dd-9ccaf9e23f60/cover"/>
   </programme>
-  <programme channel="tnt3" start="20270101130000 +0000" stop="20270101150000 +0000">
-    <title lang="en">Live: Cross Country Skiing WC</title>
-    <desc lang="en">New Year's Day action from the Jura Mountains as the 21st Tour de Ski gets under way with the men's and women's classic sprint finals at Les Rousses.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9a5a6cf1-1a79-46d0-a753-89ee9ea7f436/cover"/>
+  <programme channel="tnt3" start="20270101120000 +0000" stop="20270101130000 +0000">
+    <title lang="en">Fishing: On the Bank</title>
+    <desc lang="en">Hughesey dives beneath the surface to see what really happens when you cast. Then Fordy heads to a rather special trout stillwater, 1000 feet above sea level on Exmoor.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/de189620-afc1-4693-aaea-3c547e012bce/cover"/>
+  </programme>
+  <programme channel="tnt3" start="20270101130000 +0000" stop="20270101140000 +0000">
+    <title lang="en">ESC Shooting - Champions League</title>
+    <desc lang="en">A look back at the European Shooting Confederation Champions League in Malta, as the continent's top air rifle, air pistol, trap and skeet shooters chase team titles.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/383b36cb-f005-481e-bbf4-ee62da684e11/cover"/>
+  </programme>
+  <programme channel="tnt3" start="20270101140000 +0000" stop="20270101143000 +0000">
+    <title lang="en">PL Stories: Cesc Fabregas</title>
+    <desc lang="en">From his emergence as a teenage sensation at Arsenal to winning two Premier League titles with Chelsea, Cesc Fabregas reflects on his Hall of Fame career.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ca245081-8dfd-49a4-a194-ceb45c1ffe3d/cover"/>
+  </programme>
+  <programme channel="tnt3" start="20270101143000 +0000" stop="20270101150000 +0000">
+    <title lang="en">The Big Interview: Ashley Cole</title>
+    <desc lang="en">Legendary defender Ashley Cole reflects on a glittering career that saw him lift two Premier League titles at Arsenal and another at Chelsea.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/1cfee136-b681-415f-b7ec-289380358033/cover"/>
   </programme>
   <programme channel="tnt3" start="20270101150000 +0000" stop="20270101153000 +0000">
     <title lang="en">Inside Serie A</title>
@@ -6098,7 +6090,7 @@
   </programme>
   <programme channel="4seven.uk" start="20270102031500 +0000" stop="20270102043500 +0000">
     <title lang="en">Gogglebox Festive Special</title>
-    <desc lang="en">A bumper, super-stuffed edition as Britain's sharpest armchair critics review 2026's Christmas TV.</desc>
+    <desc lang="en">The Goggleboxers check out 2026's Christmas telly, from Bake Off to The Masked Singer, The 1% Club, Adrian Mole, Onwards and Sideways, Fall 2, Only Connect and Dynamo vs Houdini.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f17f0c80-9edf-42a4-8b6f-d085510a0854/cover"/>
     <episode-num system="xmltv_ns">27.16.0</episode-num>
     <episode-num system="onscreen">S28E17</episode-num>
@@ -17464,11 +17456,6 @@
     <desc lang="en">Detailed weather forecast.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9a193e73-b8bf-4250-9394-8f456e6cc70d/cover"/>
   </programme>
-  <programme channel="BBCParliament.uk" start="20261230180000 +0000" stop="20261231000000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7021fa72-f0a9-4a5f-80f1-dabc23c3ed6f/cover"/>
-  </programme>
   <programme channel="BBCParliament.uk" start="20261231000000 +0000" stop="20261231060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
@@ -18185,8 +18172,8 @@
     <title lang="en">Top of the Pops: Review of the Year 2026</title>
     <desc lang="en">Clara Amfo looks back over the musical stories and highlights of 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f401bb8d-237c-4ae4-9b7e-ba3b21dadb51/cover"/>
-    <episode-num system="xmltv_ns">2025.44.0</episode-num>
-    <episode-num system="onscreen">S2026E45</episode-num>
+    <episode-num system="xmltv_ns">2025.43.0</episode-num>
+    <episode-num system="onscreen">S2026E44</episode-num>
   </programme>
   <programme channel="BBCTwoEngland.uk" start="20261231190000 +0000" stop="20261231193000 +0000">
     <title lang="en">Festive House of Games</title>
@@ -18595,8 +18582,8 @@
     <title lang="en">Top of the Pops: Review of the Year 2026</title>
     <desc lang="en">Clara Amfo looks back over the musical stories and highlights of 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f401bb8d-237c-4ae4-9b7e-ba3b21dadb51/cover"/>
-    <episode-num system="xmltv_ns">2025.44.0</episode-num>
-    <episode-num system="onscreen">S2026E45</episode-num>
+    <episode-num system="xmltv_ns">2025.43.0</episode-num>
+    <episode-num system="onscreen">S2026E44</episode-num>
   </programme>
   <programme channel="BBCTwoHD.uk" start="20261231190000 +0000" stop="20261231193000 +0000">
     <title lang="en">Festive House of Games</title>
@@ -19005,8 +18992,8 @@
     <title lang="en">Top of the Pops: Review of the Year 2026</title>
     <desc lang="en">Clara Amfo looks back over the musical stories and highlights of 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f401bb8d-237c-4ae4-9b7e-ba3b21dadb51/cover"/>
-    <episode-num system="xmltv_ns">2025.44.0</episode-num>
-    <episode-num system="onscreen">S2026E45</episode-num>
+    <episode-num system="xmltv_ns">2025.43.0</episode-num>
+    <episode-num system="onscreen">S2026E44</episode-num>
   </programme>
   <programme channel="BBCTwoNorthernIreland.uk" start="20261231190000 +0000" stop="20261231193000 +0000">
     <title lang="en">Festive House of Games</title>
@@ -19415,8 +19402,8 @@
     <title lang="en">Top of the Pops: Review of the Year 2026</title>
     <desc lang="en">Clara Amfo looks back over the musical stories and highlights of 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f401bb8d-237c-4ae4-9b7e-ba3b21dadb51/cover"/>
-    <episode-num system="xmltv_ns">2025.44.0</episode-num>
-    <episode-num system="onscreen">S2026E45</episode-num>
+    <episode-num system="xmltv_ns">2025.43.0</episode-num>
+    <episode-num system="onscreen">S2026E44</episode-num>
   </programme>
   <programme channel="BBCTwoWales.uk" start="20261231190000 +0000" stop="20261231193000 +0000">
     <title lang="en">Festive House of Games</title>
@@ -20917,9 +20904,6 @@
     <episode-num system="xmltv_ns">0.48.0</episode-num>
     <episode-num system="onscreen">S1E49</episode-num>
   </programme>
-  <programme channel="CBBC.uk" start="20261230185800 +0000" stop="20261231005800 +0000">
-    <title lang="en">.programmes start at 7.00am</title>
-  </programme>
   <programme channel="CBBC.uk" start="20261231005800 +0000" stop="20261231052959 +0000">
     <title lang="en">.programmes start at 7.00am</title>
   </programme>
@@ -21884,9 +21868,6 @@
   </programme>
   <programme channel="CBBC.uk" start="20270102185800 +0000" stop="20270103005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-  <programme channel="CBeebies.uk" start="20261230185800 +0000" stop="20261231005800 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
   <programme channel="CBeebies.uk" start="20261231005800 +0000" stop="20261231052959 +0000">
     <title lang="en">..programmes start at 6.00am</title>
@@ -24478,7 +24459,7 @@
   <programme channel="Channel5Plus1.uk" start="20261231090500 +0000" stop="20261231092500 +0000">
     <title lang="en">PAW Patrol</title>
     <desc lang="en">...Snack-Snatcher. When the Adventure Bay potluck food goes missing, the Search &amp; Rescue pups deputise the whole community  to track it down.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1540a9bc-8904-4dae-bcd8-ef2aa0648f94/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/7c951caa-2ffa-4bf5-b771-b420a8019d34/cover"/>
     <episode-num system="xmltv_ns">11.4.0</episode-num>
     <episode-num system="onscreen">S12E5</episode-num>
   </programme>
@@ -42702,9 +42683,8 @@
     <icon src="https://images.metadata.sky.com/pd-image/5115875b-b155-4db2-b224-5ba0a646d50a/cover"/>
   </programme>
   <programme channel="More4.uk" start="20270101060000 +0000" stop="20270101085500 +0000">
-    <title lang="en">High Street - Shopping</title>
-    <desc lang="en">Teleshopping with High Street TV</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/948c2176-3ebf-474f-a699-9a8b08d61248/cover"/>
+    <title lang="en">Teleshopping</title>
+    <desc lang="en">Teleshopping</desc>
   </programme>
   <programme channel="More4.uk" start="20270101085500 +0000" stop="20270101092000 +0000">
     <title lang="en">Kirstie's Vintage Gems</title>
@@ -42887,9 +42867,8 @@
     <episode-num system="onscreen">S2E14</episode-num>
   </programme>
   <programme channel="More4.uk" start="20270102040000 +0000" stop="20270102060000 +0000">
-    <title lang="en">High Street - Shopping</title>
-    <desc lang="en">Teleshopping with High Street TV</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/24973118-b1cb-4990-8bc6-215da7cf3653/cover"/>
+    <title lang="en">Teleshopping</title>
+    <desc lang="en">Teleshopping</desc>
   </programme>
   <programme channel="More4.uk" start="20270102060000 +0000" stop="20270102085500 +0000">
     <title lang="en">Teleshopping</title>
@@ -43293,9 +43272,8 @@
     <icon src="https://images.metadata.sky.com/pd-image/5115875b-b155-4db2-b224-5ba0a646d50a/cover"/>
   </programme>
   <programme channel="More4Plus1.uk" start="20270101060000 +0000" stop="20270101095500 +0000">
-    <title lang="en">High Street - Shopping</title>
-    <desc lang="en">Teleshopping with High Street TV</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/948c2176-3ebf-474f-a699-9a8b08d61248/cover"/>
+    <title lang="en">Teleshopping</title>
+    <desc lang="en">Teleshopping</desc>
   </programme>
   <programme channel="More4Plus1.uk" start="20270101095500 +0000" stop="20270101102000 +0000">
     <title lang="en">Kirstie's Vintage Gems</title>
@@ -43478,9 +43456,8 @@
     <episode-num system="onscreen">S2E14</episode-num>
   </programme>
   <programme channel="More4Plus1.uk" start="20270102050000 +0000" stop="20270102060000 +0000">
-    <title lang="en">High Street - Shopping</title>
-    <desc lang="en">Teleshopping with High Street TV</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/24973118-b1cb-4990-8bc6-215da7cf3653/cover"/>
+    <title lang="en">Teleshopping</title>
+    <desc lang="en">Teleshopping</desc>
   </programme>
   <programme channel="More4Plus1.uk" start="20270102060000 +0000" stop="20270102095500 +0000">
     <title lang="en">Teleshopping</title>
